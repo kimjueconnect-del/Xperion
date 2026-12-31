@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home — with hreflang alternates for all six languages -->
+  <url>
+    <loc>https://hailmary.example.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?lang=bn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hailmary.example.com/"/>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=markets-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=markets-guide&amp;lang=bn"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=room-sets</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=room-sets&amp;lang=bn"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=blog</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=blog&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=blog&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=blog&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=blog&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=blog&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=blog&amp;lang=bn"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=academy</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=academy&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=academy&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=academy&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=academy&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=academy&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=academy&amp;lang=bn"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=testimonials</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=testimonials&amp;lang=bn"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hailmary.example.com/?view=legal&amp;doc=refund</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=ta"/>
+    <xhtml:link rel="alternate" hreflang="te-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=te"/>
+    <xhtml:link rel="alternate" hreflang="bn-IN" href="https://hailmary.example.com/?view=legal&amp;doc=refund&amp;lang=bn"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

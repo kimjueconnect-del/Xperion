@@ -1,0 +1,610 @@
+{
+ "TERMS": {
+  "title": "नियम और शर्तें",
+  "subtitle": "Hail Mary Technologies Pvt. Ltd. — थोक मार्केटप्लेस",
+  "updated": "15 जनवरी 2025",
+  "sections": [
+   {
+    "h": "1. नियमों की स्वीकृति",
+    "paras": [
+     "ये नियम और शर्तें (\"नियम\") आपके (\"आप\", \"आपका\") और Hail Mary Technologies Pvt. Ltd., जो कि कंपनी अधिनियम, 2013 के अंतर्गत पंजीकृत एक कंपनी है, जिसका पंजीकृत कार्यालय नई दिल्ली, भारत में है (\"Hail Mary\", \"हम\", \"हमें\", \"हमारा\"), के बीच बनने वाला एक बंधनपूर्ण समझौता है।",
+     "खाता पंजीकृत करने, प्लेटफॉर्म ब्राउज़ करने, ऑर्डर देने, उत्पाद सूचीबद्ध करने, ट्रांसपोर्ट असाइनमेंट स्वीकार करने, एक बिक्री प्रतिनिधि के रूप में नामांकन करने, या अन्यथा Hail Mary प्लेटफॉर्म, मोबाइल एप्लिकेशन, वेबसाइट और किसी भी संबंधित सेवाओं (संयुक्त रूप से, \"प्लेटफॉर्म\" या \"सेवाएं\") का उपयोग करने के माध्यम से, आप यह पुष्टि करते हैं कि आपने इन नियमों को पढ़ा, समझा है और इनसे बंधे रहने के लिए सहमत हैं।",
+     "यदि आप इन नियमों के किसी भी भाग से सहमत नहीं हैं, तो आपको तुरंत प्लेटफॉर्म का उपयोग बंद कर देना चाहिए। इन नियमों पर किए गए किसी भी अपडेट के बाद जारी उपयोग, संशोधित नियमों की स्वीकृति माना जाता है।",
+     "आप यह प्रतिनिधित्व करते हैं कि आप कम से कम अठारह (18) वर्ष की आयु के हैं और इस समझौते में प्रवेश करने की कानूनी क्षमता रखते हैं। यदि आप किसी व्यावसायिक इकाई के प्रतिनिधि के रूप में प्लेटफॉर्म तक पहुँच रहे हैं, तो आप यह प्रतिनिधित्व करते हैं कि आप उस इकाई को इन नियमों से बांधने के लिए उचित रूप से अधिकृत हैं।"
+    ]
+   },
+   {
+    "h": "2. परिभाषाएं",
+    "paras": [
+     "इन नियमों में, जब तक संदर्भ कुछ अन्य न बताए, तब तक:"
+    ],
+    "list": [
+     "\"Hail Mary\" का अर्थ Hail Mary Technologies Pvt. Ltd. और उसके उत्तराधिकारी और अधिग्रहणकर्ता हैं।",
+     "\"प्लेटफॉर्म\" का अर्थ Hailmary द्वारा संचालित वेबसाइट, मोबाल एप्लिकेशन, एप्लिकेशन प्रोग्रामिंग इंटरफेस, डैशबोर्ड और सभी संबंधित डिजिटल इंफ्रास्ट्रक्चर है।",
+     "\"विक्रेता\" का अर्थ एक पंजीकृत व्यावसायिक उपयोगकर्ता है जो खरीदारों को थोक में बेचने के लिए प्लेटफॉर्म पर उत्पादों की सूची बनाता है।",
+     "\"खरीदार\" का अर्थ एक पंजीकृत उपयोगकर्ता है जो विक्रेताओं द्वारा सूचीबद्ध उत्पादों के थोक खरीदारी के लिए प्लेटफॉर्म पर ऑर्डर देता है।",
+     "\"ट्रांसपोर्ट पार्टनर\" का अर्थ एक पंजीकृत लॉजिस्टिक्स प्रदाता है जो विक्रेता से माल उठाने और खरीदार तक पहुँचाने के लिए तैनात किया गया है।",
+     "\"बिक्री प्रतिनिधि\" का अर्थ एक पंजीकृत व्यक्ति या इकाई है जो खरीदारों को प्लेटफॉर्म पर लाता है और नीचे धारा 7 के अनुसार योग्य ऑर्डर पर कमीशन कमाता है।",
+     "\"ऑर्डर\" का अर्थ एक पुष्टिकृत खरीदारी अनुरोध है जो खरीदार द्वारा विक्रेता से एक या अधिक उत्पादों के लिए प्लेटफॉर्म पर दिया जाता है, जिसे विक्रेता द्वारा स्वीकार किया जाता है और प्लेटफॉर्म के माध्यम से रूट किया जाता है।",
+     "\"MOQ\" का अर्थ न्यूनतम ऑर्डर मात्रा है, जो प्लेटफॉर्म पर किसी उत्पाद को ऑर्डर किए जाने की सबसे छोटी मात्रा है।",
+     "\"GST\" का अर्थ वस्तु और सेवा कर है जो भारत में वस्तु और सेवा कर अधिनियम, 2017 और संबंधित विधानों के तहत लगाया जाता है।",
+     "\"प्लेटफॉर्म शुल्क\" का अर्थ वह शुल्क, कमीशन या चार्ज है जो Hail Mary को धारा 12 में वर्णित के अनुसार चुकाया जाता है।"
+    ]
+   },
+   {
+    "h": "3. खाता पंजीकरण और ज़िम्मेदारियाँ",
+    "paras": [
+     "प्लेटफॉर्म की अधिकांश सुविधाओं तक पहुँचने के लिए, आपको एक खाता पंजीकृत करना होगा जिसमें सटीक, वर्तमान और पूर्ण जानकारी प्रदान करें, जिसमें आपका कानूनी नाम, व्यावसायिक नाम (जहाँ लागू हो), पंजीकृत व्यावसायिक पता, जीएसटी पहचान संख्या (जहाँ लागू हो), संपर्क संख्या और ईमेल पता शामिल है।",
+     "आप अपने लॉगिन क्रेडेंशियल्स की गोपनीयता बनाए रखने और अपने खाते के तह� होने वाली सभी गतिविधियों के लिए अकेले ज़िम्मेदार हैं। आप सहमत हैं कि आप हमें किसी भी अनधिकृत पहुँच, संदिग्ध धोखाधड़ी या अन्य सुरक्षा उल्लंघन की स्थिति में तुरंत grievance@hailmary.com पर अवगत कराएंगे।",
+     "आप बिना हमारी पूर्व लिखिक सहमति के एक ही कानूनी इकाई के लिए एक से अधिक खाता पंजीकृत नहीं कर सकते, और आप अपना खाता किसी तीसरे पक्ष को स्थानांतरित, बेच या सौंप नहीं सकते।",
+     "Hail Mary को किसी भी खाते को निलंबित या रद्द करने का अधिकार रखता है जिसमें गलत, भ्रामक या अपूर्ण जानकारी पाई जाती है, या जो धोखाधड़ी, शोषण या अवैध गतिविधि से संबंधित है।"
+    ]
+   },
+   {
+    "h": "4. खरीदार की शर्तें",
+    "paras": [
+     "एक खरीदा�र के रूप में, आप प्लेटफॉर्म ब्राउज़ कर सकते हैं, उत्पादों और मूल्यों की तुलना कर सकते हैं, और विक्रेता द्वारा निर्धारित एमओक्यू या उससे अधिक पर ऑर्डर रख सकते हैं। जहाँ पेश किया गया हो, बल्क मूल्य टियर्स ऑर्डर की मात्रा के आधार पर स्वचालित रूप से लागू होंगे।",
+     "जब आप एक ऑर्डर रखते हैं, तो आप Hail Mary को ऑर्डर की विवरण, डिलीवरी पता और संपर्क जानकारी को संबंधित विक्रेता और नियुक्त परिवहन भागीदार के साथ साझा करने की अधिकृत करते हैं, जिसका उद्देश्य केवल निष्पादन के लिए सीमित है।",
+     "आप सहमत हैं कि आप एक पूर्ण और सटीक डिलीवरी पता प्रदान करेंगे, जिसमें लैंडमार्क, पिन कोड और एक पहुँच सकने वाला संपर्क संख्या शामिल है। Hail Mary और इसके परिवहन भागीदार आप द्वारा प्रदान की गई अपूर्ण या गलत पता जानकारी से उत्पन्न होने वाली किसी भी देरी या विफल डिलीवरी के लिए ज़िम्मेदार नहीं होंगे।",
+     "आप ऑर्डर को विक्रेता द्वारा स्वीकार करने से पहले किसी भी शुल्क के बिना रद्द कर सकते हैं। एक बार जब विक्रेता ऑर्डर को स्वीकार कर लेता है और डिस्पैच के लिए तैयारी शुरू कर देता है, तो रद्दीकरण पर एक उचित शुल्क लग सकता है, जैसा कि रद्दीकरण के समय प्लेटफॉर्म पर संप्रेषित किया जाएगा।",
+     "आप भुगतान के बिना धोखापूर्वक माल प्राप्त करने, प्रतिस्पर्धी खुफिया जानकारी के लिए विक्रेता क्षमता का परीक्षण करने, या अपने उपयोग या फिर से बिक्री के लिए वास्तविक थोक खरीदारी के अलावा किसी अन्य उद्देश्य के लिए ऑर्डर रखने का इरादा नहीं रखेंगे।"
+    ]
+   },
+   {
+    "h": "5. विक्रेता की शर्तें",
+    "paras": [
+     "एक विक्रेता के रूप में, आप प्रतिनिधित्व करते हैं कि आपके पास प्लेटफॉर्म पर सूचीबद्ध उत्पादों को निर्मित करने, आयात करने, भंडारित करने और बेचने के लिए आवश्यक सभी लाइसेंस, पंजीकरण और अनुमतियाँ हैं, जिसमें लागू होने पर वैध जीएसटी पंजीकरण भी शामिल है। आप सटीक उत्पाद शीर्षक, विवरण, विशिष्टताएँ, छवियाँ, कीमतें, न्यूनतम ऑर्डर मात्रा (MOQ) और स्टॉक उपलब्धता प्रदर्शित करने के लिए सहमत हैं।",
+     "सूचीबद्ध छवियाँ वास्तविक उत्पाद का प्रतिनिधित्व करना चाहिए। स्टॉक छवियाँ, तीसरे पक्षों से प्राप्त वाटरमार्क वाली छवियाँ, या उत्पाद को गलत प्रतिनिधित्व करने वाली छवियाँ कड़े तौर पर प्रतिबंधित हैं।",
+     "आप Hail Mary को एक गैर-एक्सक्लूसिव, रॉयल्टी-मुक्त, विश्वव्यापी लाइसेंस प्रदान करते हैं कि वे बाज़ारिंग और ऑर्डर्स को पूरा करने के उद्देश्य से, हमारी IT और IP सुरक्षा नीति में विस्तार से वर्णित के अनुसार, अपने उत्पाद सूचीबद्ध करने, पुनरुत्पादित करने और वितरित करने के लिए प्लेटफॉर्म पर आपकी उत्पाद सूचीबद्ध करने, छवियों और विवरणों का प्रदर्शन कर सकें।",
+     "आप खरीदार को चेकआउट पर दिखाए गए डिस्पैच टाइमलाइन के भीतर स्वीकृत ऑर्डर्स को पूरा करेंगे। दोहराए गए देरी, स्वीकृत ऑर्डर्स की रद्दीकरण, या गलत, दोषपूर्ण या नकली सामान का भेजना, आपके विक्रेता खाते पर रैंकिंग दंड, निलंबन या रद्दीकरण का कारण बन सकता है।",
+     "आप कोई भी ऐसी वस्तु सूचीबद्ध नहीं करेंगे जो भारतीय कानून के अधीन प्रतिबंधित है, जिसमें सीमित दवाओं और नशीली पदार्थों, नकली मुद्रा, अनधिकृत बंदूकें और गोला-बारूद, सिगरेट और अन्य तंबाकू उत्पाद अधिनियम, 2003 के उल्लंघन में तंबाकू उत्पाद, हाथी दांत और वन्यजीव संरक्षण अधिनियम, 1972 के अंतर्गत संरक्षित वन्यजीव उत्पाद, या भारत सरकार द्वारा बिक्री प्रतिबंधित की गई कोई भी वस्तु शामिल है।",
+     "Hail Mary अपनी विवेकाधिकार के अनुसार, कुछ विक्रेताओं को वरीयता वाली स्थिति और प्रचार के साथ 'एक्सक्लूसिव' स्थिति प्रदान कर सकता है। एक्सक्लूसिव स्थिति एक विक्रेता को अन्य चैनलों से बेचने से रोकती नहीं है, लेकिन विक्रेता प्लेटफॉर्म पर उसी उत्पाद को किसी भी अन्य ऑनलाइन चैनल पर उपलब्ध कीमत से अधिक कीमत पर सूचीबद्ध नहीं करेगा।"
+    ]
+   },
+   {
+    "h": "6. Transport Partner Terms",
+    "paras": [
+     "As a Transport Partner, you agree to accept delivery assignments routed to you by the Platform, to pick up the consignment from the Vendor within the agreed pickup window, and to deliver it to the Buyer address within the service-level commitment shown to the Buyer at checkout.",
+     "You shall handle all consignments with reasonable care, provide adequate packaging protection where the Vendor packaging is insufficient, and immediately report any shortage, damage or discrepancy at the time of pickup to Hail Mary through the Transport Partner dashboard.",
+     "You are responsible for the safe custody of the consignment from pickup to delivery. Hail Mary shall not be liable for loss, theft, pilferage or damage to goods while they are in your custody, save where such loss arises directly from a defect in the Platform itself.",
+     "You shall comply with all applicable motor vehicle, transport and labour laws, hold valid permits and insurance for the vehicles deployed, and ensure that drivers and helpers are duly licensed and verified.",
+     "Failure to meet the agreed delivery service-level, repeated incidents of damage or pilferage, or breach of these Transport Partner Terms may result in reduction of assigned routes, financial penalties, suspension or termination of your Transport Partner account."
+    ]
+   },
+   {
+    "h": "7. Sales Representative Program",
+    "paras": [
+     "The Hail Mary Sales Representative Program (\"SR Program\") permits registered individuals and entities (\"Sales Representatives\") to refer prospective Buyers to the Platform and earn commission on eligible Orders placed by such Buyers.",
+     "To be eligible for the SR Program, you must register, complete the prescribed onboarding, provide a valid Permanent Account Number (PAN), bank account details and, where applicable, GST registration, and remain in good standing under these Terms.",
+     "Commission accrues only on Orders that are (a) placed by a Buyer you have referred using your unique referral identifier, (b) accepted by the Vendor, (c) successfully delivered to the Buyer, and (d) not subject to a successful refund or chargeback. The applicable commission rate, slab structure and exclusions will be published on the SR Program dashboard and may be revised by Hail Mary with prior notice.",
+     "Commission payouts shall be made on a monthly cycle, net of applicable Indian withholding tax (Tax Deducted at Source), to the bank account registered with us. You are responsible for declaring and paying all taxes due on commission income earned through the SR Program.",
+     "Hail Mary may suspend or terminate your participation in the SR Program at any time, with or without cause, including where you are found to have engaged in self-referral, referral of fictitious Buyers, manipulation of Orders, misrepresentation of Hail Mary to prospective Buyers, or any other abuse of the program."
+    ]
+   },
+   {
+    "h": "8. ऑर्डर, कीमतें और कर",
+    "paras": [
+     "प्लेटफॉर्म पर प्रदर्शित सभी कीमतें भारतीय रुपये (INR) में हैं और अन्यथा न कहे जाएं तो जीएसटी सहित नहीं हैं। संबंधित उत्पाद श्रेणी के लिए जीएसटी अधिनियम के अंतर्गत अधिसूचित दर पर लागू जीएसटी, चेकआउट पर जोड़ा जाएगा।",
+     "Hail Mary यह सुनिश्चित करने के लिए प्रयास करता है कि प्लेटफॉर्म पर प्रदर्शित कीमतें सटीक हों। हालांकि, यदि कोई स्पष्ट कीमत त्रुटि होती है, तो Hail Mary के पास डिस्पैच से पहले प्रभावित ऑर्डर को रद्द करने का अधिकार होता है और आपको सही कीमत पर फिर से ऑर्डर करने का विकल्प प्रदान करता है, या रद्द ऑर्डर के मूल्य को आपके Hail Mary खरीदने वाले खाते में क्रेडिट के रूप में प्राप्त करने का विकल्प देता है। मौद्रिक रिफंड्स प्रदान नहीं किए जाते; हमारे रिफंड और एक्सचेंज पॉलिसी देखें।",
+     "प्रत्येक ऑर्डर विक्रेता के द्वारा एक कर-अनुपालन वाला इनवॉइस जारी करेगा, जिसमें विक्रेता जीएसटी पहचान संख्या, खरीदने वाले जीएसटी पहचान संख्या (जहाँ प्रदान की गई हो), हार्मोनाइज्ड सिस्टम नामकरण (HSN) कोड, लागू कर दर और जीएसटी अधिनियम और उसके तहत बनाए गए नियमों के अंतर्गत आवश्यक सभी अन्य विवरण होंगे।",
+     "बल्क कीमत पदों और प्रचारक छूट, जहाँ लागू हो, उन्हें प्लेटफॉर्म द्वारा स्वचालित रूप से लागू किया जाएगा और अंतिम इनवॉइस में दर्शाया जाएगा। Hail Mary के पास किसी भी समय बिना पूर्व सूचना के किसी भी प्रचार को वापस लेने या संशोधित करने का अधिकार है।"
+    ]
+   },
+   {
+    "h": "9. भुगतान और रिफंड",
+    "paras": [
+     "खरीदने वाले चेकआउट पर सक्षम भुगतान विधियों के माध्यम से ऑर्डर के लिए भुगतान कर सकते हैं, जिसमें समर्थित भुगतान गेटवे के माध्यम से प्रीपेड ऑनलाइन भुगतान और गंतव्य पिन कोड के लिए उपलब्ध होने पर कैश ऑन डिलीवरी (COD) शामिल हो सकता है।",
+     "प्रीपेड ऑर्डर के लिए, भुगतान एक तीसरे पक्ष के भुगतान गेटवे द्वारा संसाधित किया जाएगा। Hail Mary पूर्ण कार्ड नंबर या नेट-बैंकिंग क्रेडेंशियल्स संग्रहीत नहीं करता है; भुगतान अधिकारीकरण केवल गेटवे और खरीदने वाले के बैंक द्वारा संभाला जाता है।",
+     "Hail मैरी मौद्रिक रिफंड प्रदान नहीं करता है। जहाँ एक ऑर्डर टूटा हुआ, बेमेल या खरीदने वाले की इच्छा के अनुरूप नहीं आता है, वहाँ खरीदने वाले को हमारे रिफंड और एक्सचेंज पॉलिसी के अनुसार बदलाने का अधिकार प्राप्त है: प्रभावित आइटम को एक नए, प्रासंगिक बदलाव उत्पाद के लिए बदल दिया जाता है। जहाँ एक बदलाव कम मूल्य का होता है, तो अंतर को खरीदने वाले के Hail Mary खाते में क्रेडिट के रूप में रिफंड करने के बजाय जमा किया जाता है; खाता क्रेडिट कभी भी समाप्त नहीं होता और भविष्य के ऑर्डर पर लागू किया जाता है।",
+     "Hail Mary प्रत्येक डिलीवर्ड ऑर्डर के शुद्ध बिक्री प्रगति को विक्रेता को भेजेगा, लागू प्लेटफॉर्म शुल्क, भुगतान गेटवे शुल्क और विक्रेता द्वारा Hail Mary को देय किसी भी अन्य राशि को काटने के बाद, विक्रेता डैशबोर्ड में प्रकाशित बसंत चक्र के अनुसार।"
+    ]
+   },
+   {
+    "h": "10. डिलीवरी और हानि का जोखिम",
+    "paras": [
+     "वस्तुओं में जोखिम विक्रेता से खरीदार के पास तब बदल जाता है जब वस्तुएं खरीदार को या उसके द्वारा डिलीवरी पते पर अधिकृत व्यक्ति को सौंप दी जाती हैं। वस्तुओं का स्वामित्व पूर्ण भुगतान प्राप्त होने पर खरीदार के पास चला जाता है।",
+     "चेकआउट पर दिखाई गई अनुमानित डिलीवरी तिथियां संकेतात्मक हैं और विक्रेता डिलीवरी समय, गंतव्य पिन कोड, रूट घनता और मौसम सहित कारकों पर निर्भर करती हैं। Hail Mary किसी भी देरी के लिए जिम्मेदार नहीं होगा जो उसके उचित नियंत्रण से परे की घटनाओं से हो, जिसमें धारा 16 के अंतर्गत बल माजूर घटनाएं भी शामिल हैं।",
+     "खरीदार को डिलीवरी के समय कार्गो की जांच करनी चाहिए और इसे स्वीकार करने से पहले डिलीवरी के प्रमाण पर किसी भी दिखाई देने वाली क्षति या कमी को नोट करना चाहिए। डिलीवरी पर दिखाई न देने वाली छिपी हुई खराइयों की रिपोर्ट प्लेटफॉर्म के माध्यम से डिलीवरी के चालीस (48) घंटों के भीतर दी जानी चाहिए।"
+    ]
+   },
+   {
+    "h": "11. रिटर्न, रिप्लेसमेंट और विवाद",
+    "paras": [
+     "रिटर्न और रिप्लेसमेंट ऑर्डर के समय प्रोडक्ट लिस्टिंग पर प्रदर्शित रिटर्न पॉलिसी द्वारा नियंत्रित किए जाते हैं। जहां एक विक्रेता रिटर्न विंडो प्रदान करता है, खरीदार उस विंडो के भीतर प्लेटफॉर्म के माध्यम से रिटर्न अनुरोध दर्ज कर सकता है।",
+     "Hail Mary एक विवाद निपटान तंत्र संचालित करता है। खरीदार डिलीवरी के बाद सात (7) दिनों के भीतर फोटोग्राफ और समस्या का विवरण प्रदान करके एक विवाद उठा सकता है। Hail Mary खरीदार और विक्रेता के बीच संचार को सुविधाजनक बनाएगा और जहां पक्ष उचित अवधि के भीतर समझौता नहीं कर पाते हैं, तो वह एक बाध्यकारी निर्णय देगा।",
+     "जहां Hail Mary निर्धारित करता है कि एक विक्रेता ने नकली, दोषपूर्ण या सामग्री से गंभीर रूप से अनुपालन न करने वाली वस्तुएं भेजी हैं, तो यह खरीदार के लिए एक प्रतिस्थापन एक्सचेंज व्यवस्था करेगा (या खाता क्रेडिट जहां कोई संबंधित प्रतिस्थापन उपलब्ध न हो), विक्रेता के लंबित निपटान से संबंधित राशि को वसूलेगा, और ऐसे अन्य कार्य करेगा जो यह उचित समझता है, जिसमें विक्रेता खाते का निलंबन भी शामिल है।"
+    ]
+   },
+   {
+    "h": "12. प्लेटफॉर्म शुल्क और कमीशन",
+    "paras": [
+     "Hail Mary वेंडर्स को एक प्लेटफॉर्म शुल्क चार्ज करता है, जिसमें प्रत्येक डिलीवर्ड ऑर्डर की बिक्री की कीमत पर कमीशन और वेंडर समझौते और वेंडर डैशबोर्ड में प्रकाशित होने वाले अन्य शुल्क शामिल होते हैं। प्लेटफॉर्म शुल्क प्लेटफॉर्म के उपयोग, भुगतान प्रसंस्करण, विवाद सुलझाने और Hail Mary खरीदार आधार तक पहुंच को कवर करता है।",
+     "Hail Mary कैंडिडेट लिस्टिंग्स, ब्रांड स्टोर्स, विज्ञापन और एनालिटिक्स जैसी वैकल्पिक सेवाओं के लिए भी शुल्क चार्ज कर सकता है, जिन्हें अलग से बिल किया जाएगा और जब तक कि अन्यथा न कहा गया हो, वे अवितर्कणीय होंगे।",
+     "सभी शुल्क लागू कर चुके करों के सिवाय होते हैं। शुल्क पर जीएसटी वर्तमान दर पर लगाया जाएगा और Hail Mary द्वारा वेंडर को एक कर चालान जारी किया जाएगा।",
+     "Hail Mary अपने शुल्क संरचना को वेंडर्स को कम से कम तीस (30) दिनों की सूचना देकर संशोधित कर सकता है। संशोधित शुल्क संरचना के प्रभावी दिनांक के बाद प्लेटफॉर्म का उपयोग जारी रखना संशोधित शुल्कों की स्वीकृति का प्रतिनिधित्व करता है।"
+    ]
+   },
+   {
+    "h": "13. प्रतिबंधित आचरण",
+    "paras": [
+     "आप प्लेटफॉर्म के उपयोग के संबंध में निम्नलिखित करने नहीं होंगे:"
+    ],
+    "list": [
+     "धोखाधड़ी, ठगी या छलकपट गतिविधियों में शामिल होना, जिसमें भुगतान करने का कोई इरादा नहीं रखते हुए ऑर्डर देना, नकली समीक्षा जमा करना, या कीमत यरेटिंग को नियंत्रित करने के लिए अन्य उपयोगकर्ताओं के साथ षड्यंत्र करना;",
+     "प्लेटफॉर्म के सोर्स कोड, संरचना, अनुक्रम या डेटा को स्क्रैप करना, मिरर करना, रिवर्स इंजीनियर करना, डीकंपाइल करना या अन्यथा निकालने का प्रयास करना, जब तक कि हमारे IT और IP संरक्षण नीति के तहत स्पष्ट रूप से अनुमति न दी गई हो;",
+     "वायरस, मैलवेयर, रैन्समवेयर या किसी अन्य दुर्भावनापूर्ण कोड को पेश करना, या प्लेटफॉर्म, इसके डेटाबेस, APIs या इंफ्रास्ट्रक्चर तक अनधिकृत पहुंच का प्रयास करना;",
+     "किसी तीसरे पक्ष के बौद्धिक संपदा, गोपनीयता या अन्य अधिकारों का उल्लंघन करने के लिए प्लेटफॉर्म का उपयोग करना;",
+     "किसी अन्य उपयोगकर्ता, Hail Mary कर्मचारी, वेंडर, ट्रांसपोर्ट पार्टनर या बिक्री प्रतिनिधि को उत्पीड़ित करना, धमकी देना, दुर्व्यवहार करना या बदनाम करना;",
+     "किसी संभावित खरीदार, वेंडर या तीसरे पक्ष को Hail Mary, इसकी नीतियों, शुल्कों या संबद्धताओं के बारे में गलत प्रतिनिधित्व करना; या",
+     "भारतीय कानून के तहत अवैध किसी भी उद्देश्य के लिए या इन नियमों के तहत प्रतिबंधित किसी उद्देश्य के लिए प्लेटफॉर्म का उपयोग करना।"
+    ]
+   },
+   {
+    "h": "14. बौद्धिक संपदा",
+    "paras": [
+     "प्लेटफॉर्म में सभी बौद्धिक संपदा अधिकार, जिसमें सोर्स कोड, डिज़ाइन, लेआउट, \"Hail Mary\" नाम और लोगो, और Hail Mary द्वारा बनाई गई सभी मूल सामग्री शामिल हैं, वे Hail Mary Technologies Pvt. Ltd. के स्वामित्व में हैं। इन नियमों की अधीनता में, Hail Mary आपको एक सीमित, गैर-एक्सक्लूसिव, गैर-हस्तांतरणीय, रद्दीकरणीय लाइसेंस प्रदान करता है ताकि आप इसके इरादे से उपयोग के लिए प्लेटफॉर्म तक पहुंच और उपयोग कर सकें।",
+     "बौद्धिक संपदा स्वामित्व, वेंडर सामग्री लाइसेंस, प्रतिबंधित उपयोग, और 2000 के सूचना प्रौद्योगिकी अधिनियम के अनुपालन से संबंधित विस्तृत नियम हमारे IT और IP संरक्षण नीति में दिए गए हैं, जिसे संदर्भ के माध्यम से इन नियमों में शामिल किया गया है।"
+    ]
+   },
+   {
+    "h": "15. गोपनीयता",
+    "paras": [
+     "आपके प्लेटफॉर्म का उपयोग आपकी गोपनीयता नीति द्वारा भी नियंत्रित होता है, जो बताती है कि हम आपकी व्यक्तिगत जानकारी को कैसे इकट्ठा करते हैं, उपयोग करते हैं, संग्रहीत करते हैं, साझा करते हैं और उसकी रक्षा करते हैं। गोपनीयता नीति को संदर्भ के द्वारा इन शर्तों में शामिल किया गया है।",
+     "प्लेटफॉर्म का उपयोग करके, आप गोपनीयता नीति में वर्णित अपनी व्यक्तिगत जानकारी के संग्रहण, प्रसंस्करण और स्थानांतरण की स्वीकृति देते हैं।"
+    ]
+   },
+   {
+    "h": "16. दायित्व की सीमाएं",
+    "paras": [
+     "विधियों द्वारा अनुमत अधिकतम सीमा तक, Hail Mary, इसके निदेशक, अधिकारी, कर्मचारी और संबद्ध किसी भी प्रतिष्ठित, प्रत्यक्ष, आकस्मिक, विशेष, अनुगामी या सजायाफ्ज़ा नुकसान, या किसी भी लाभ की हानि, व्यवसाय की हानि, व्यावसायिक कीर्ति की हानि या डेटा की हानि के लिए जिम्मेदार नहीं होंगे, जो आपके प्लेटफॉर्म के उपयोग से या उससे संबंधित होने पर उत्पन्न होती हैं।",
+     "Hail Mary, 2000 के सूचना प्रौद्योगिकी अधिनियम और 2021 के अंतर्मध्यम दिशानिर्देश और डिजिटल मीडिया नैतिक कोड नियमों के अंतर्गत एक अंतर्मध्यम के रूप में कार्य करता है। Hail Mary किसी भी उत्पाद का उत्पादन नहीं करता है, न ही उसे संग्रहीत करता है या प्लेटफॉर्म पर सूचीबद्ध किसी भी उत्पाद का स्वामित्व लेता है, और विक्रेताओं, ट्रांसपोर्ट पार्टनर्स, बिक्री प्रतिनिधियों या अन्य उपयोगकर्ताओं के कार्यों या लापरवाही के लिए जिम्मेदार नहीं होगा।",
+     "इन शर्तों के तहत Hail Mary की कुल दायित्व, प्लेटफॉर्म से उत्पन्न होने वाले किसी भी दावे के लिए, या प्लेटफॉर्म से संबंधित होने पर, दावे के कारण बनने वाली घटना से पहले के तीन (3) महीनों में आपसे Hail Mary द्वारा प्राप्त कुल प्लेटफॉर्म शुल्क से अधिक नहीं होगी।",
+     "इन शर्तों में कुछ भी विधियों के तहत अवरुद्ध या सीमित नहीं की जा सकने वाली दायित्व को बाहर नहीं निकालेगा या सीमित नहीं करेगा, जिसमें गंभीर लापरवाही, जानबूझकर अनैतिक व्यवहार या धोखाधड़ी के लिए दायित्व शामिल है।"
+    ]
+   },
+   {
+    "h": "17. मुआवजा",
+    "paras": [
+     "आप इन शर्तों के उल्लंघन; (ब) किसी भी लागू विधि या किसी तीसरे पक्ष के अधिकार के उल्लंघन; (स) आपके द्वारा प्लेटफॉर्म पर प्रस्तुत किए गए किसी भी सामग्री, जानकारी या सामग्री; (ड) आपके द्वारा एक विक्रेता के रूप में सूचीबद्ध, बेचे या भेजे गए किसी भी उत्पाद; और (ई) आपके द्वारा एक ट्रांसपोर्ट पार्टनर के रूप में संभाले गए किसी भी कंसिगमेंट से उत्पन्न होने वाले किसी भी दावे, दावों, कार्यों, हानियों, नुकसानों, दायित्वों, लागतों और खर्चों (उचित कानूनी शुल्क सहित) से Hail Mary, इसके निदेशक, अधिकारी, कर्मचारी और संबद्धों को मुक्त और नुकसान से सुरक्षित रखने के लिए सहमत होते हैं।",
+     "Hail Mary को अपनी खर्च पर उस मामले को अपने एकांत बचाव और नियंत्रण में लेने का अधिकार आरक्षित है जिसके लिए आपके द्वारा मुआवजा दिया जाना है, जिस स्थिति में आपको उपलब्ध किसी भी बचाव को बताने में Hail Mary के साथ सहयोग करना चाहिए।"
+    ]
+   },
+   {
+    "h": "18. Termination",
+    "paras": [
+     "You may terminate your account at any time by contacting grievance@hailmary.com from your registered email address. Termination does not relieve you of obligations accrued before termination, including payment of amounts owed to Hail Mary.",
+     "Hail Mary may suspend or terminate your account and access to the Platform at any time, with or without cause and with or without notice, including where you have breached these Terms, where required by law, or where continued access would expose Hail Mary to legal or reputational risk.",
+     "Upon termination, all licences granted to you under these Terms shall cease immediately. Sections that by their nature should survive termination, including Sections 12, 14, 16, 17 and 19, shall continue in full force and effect."
+    ]
+   },
+   {
+    "h": "19. Governing Law & Dispute Resolution",
+    "paras": [
+     "These Terms shall be governed by and construed in accordance with the laws of the Republic of India, without regard to its conflict of laws principles.",
+     "Any dispute, controversy or claim arising out of or in connection with these Terms, including the existence, validity, scope, performance, breach or termination thereof, shall first be attempted to be resolved amicably through mutual discussion between the parties for a period of thirty (30) days.",
+     "If the dispute is not resolved within such period, it shall be referred to a sole arbitrator appointed mutually by the parties. The arbitration shall be conducted in the English language in accordance with the Arbitration and Conciliation Act, 1996 (as amended). The seat and venue of arbitration shall be New Delhi, India.",
+     "Subject to the arbitration clause above, the courts at New Delhi shall have exclusive jurisdiction over any matter not referred to arbitration or any application arising from the arbitration."
+    ]
+   },
+   {
+    "h": "20. Changes to Terms",
+    "paras": [
+     "Hail Mary may revise these Terms from time to time. The most current version will always be available on the Platform, with the \"Last updated\" date shown at the top of this document.",
+     "For material changes that affect your rights or obligations, Hail Mary shall provide notice through the Platform or by email to your registered address at least seven (7) days before the changes take effect.",
+     "Continued use of the Platform after the effective date of any revised Terms constitutes your acceptance of the revised Terms. If you do not agree to the revised Terms, you must stop using the Platform."
+    ]
+   },
+   {
+    "h": "21. Contact",
+    "paras": [
+     "If you have any questions, concerns or notices regarding these Terms, please contact us at:",
+     "Hail Mary Technologies Pvt. Ltd., Registered Office: New Delhi, India. Email: grievance@hailmary.com. Subject line: \"Terms & Conditions — Query\".",
+     "Grievance Officer: Ms. A. Sharma, available at grievance@hailmary.com, shall respond to your query within forty-eight (48) working hours of receipt."
+    ]
+   }
+  ]
+ },
+ "PRIVACY": {
+  "title": "Privacy Policy",
+  "subtitle": "Hail Mary Technologies Pvt. Ltd. — How We Handle Your Information",
+  "updated": "15 January 2025",
+  "sections": [
+   {
+    "h": "1. Introduction & Data Controller",
+    "paras": [
+     "Hail Mary Technologies Pvt. Ltd. (\"Hail Mary\", \"we\", \"us\", \"our\") respects your privacy and is committed to protecting the personal information you share with us through the Hail Mary platform, mobile application and related services (collectively, the \"Platform\").",
+     "This Privacy Policy explains what information we collect, why we collect it, how we use it, with whom we share it, how long we retain it, and the rights you have in relation to it. It applies to Buyers, Vendors, Transport Partners, Sales Representatives and visitors to the Platform.",
+     "Hail Mary is the data controller of the personal information processed under this Privacy Policy. Our registered office is in New Delhi, India, and we process personal information in accordance with the Information Technology Act, 2000, the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and the Digital Personal Data Protection Act, 2023, as and to the extent applicable."
+    ]
+   },
+   {
+    "h": "2. We Never Sell Your Data — Our Binding Commitment",
+    "paras": [
+     "Hail Mary does not sell, rent, trade, lease, licence, auction or otherwise monetise your personal information to any third party for any consideration, commercial or otherwise. This is a binding commitment that applies to all categories of personal information we collect, including your name, contact details, business information, order history, delivery addresses, payment references and usage data.",
+     "We do not share your personal information with any third party for that third party’s independent marketing, advertising, profiling or data-brokerage purposes. We do not engage in the practice of selling browsing history, purchase history, location data or any other personal information to data brokers, advertising networks or analytics companies.",
+     "The only instances in which we share your personal information with third parties are those described in Section 7 (Data Sharing) below, and each such instance is strictly limited to fulfilling your orders, processing payments, arranging delivery, complying with legal obligations or operating the Platform — never for selling your data as a commodity.",
+     "Vendor and Transport Partner business information (such as business name, GSTIN and registered address) is shared with Buyers only to the extent necessary for order fulfilment, invoicing and regulatory compliance. Buyer personal information is never disclosed to Vendors beyond what is needed to fulfil and deliver an order.",
+     "If we ever intend to change this commitment, we shall do so only with your explicit, informed, opt-in consent obtained through a separate consent mechanism, and not through a blanket update to this Privacy Policy. You may withdraw any such consent at any time without affecting the lawfulness of prior processing."
+    ]
+   },
+   {
+    "h": "3. Information We Collect",
+    "paras": [
+     "We collect the following categories of information when you use the Platform:"
+    ],
+    "list": [
+     "Account information: name, business name (where applicable), email address, mobile number, password (stored only as a salted PBKDF2 hash), and account role (Buyer, Vendor, Transport Partner, Sales Representative, Administrator).",
+     "Business information (Vendors and Transport Partners): legal entity name, registered business address, GST Identification Number, PAN, bank account details for settlement, and supporting registration documents such as shop establishment certificates and transport permits.",
+     "Order information: products ordered, quantities, pricing, GST, delivery address, Order history, invoices and dispute correspondence.",
+     "Delivery address information: recipient name, address line, landmark, city, state, pin code and contact number.",
+     "Payment information: for prepaid Orders, we do not store full card numbers, CVV or net-banking credentials; these are handled directly by our PCI-DSS aligned payment gateway partners. We retain only the last four digits of the card, the transaction reference and the payment status.",
+     "Device and connection information: IP address, browser type and version, operating system, device identifiers, referrer URL and approximate location derived from IP.",
+     "Usage information: pages visited, features used, time spent, search queries entered on the Platform, and clicks. We use this information in aggregated and pseudonymised form for analytics and improvement of the Platform.",
+     "Sales Representative information: PAN, bank account details for commission payout, referral identifier and commission history."
+    ]
+   },
+   {
+    "h": "3. How We Use Information",
+    "paras": [
+     "We use your personal information for the following purposes:"
+    ],
+    "list": [
+     "to register and authenticate your account and to manage your access to the Platform;",
+     "to process and fulfil your Orders, including dispatching goods, arranging delivery, generating invoices and handling returns and disputes;",
+     "to communicate with you about your account, Orders, payments, disputes, and changes to our policies and services;",
+     "to compute and disburse commission to Sales Representatives and to settle proceeds to Vendors;",
+     "to verify your identity, prevent fraud, detect prohibited conduct and comply with our legal and regulatory obligations;",
+     "to improve the Platform, including by analysing usage patterns, fixing defects and developing new features;",
+     "to send you promotional communications about products, deals and vendor offerings, where you have provided separate opt-in consent. You may withdraw consent and unsubscribe at any time through your account settings or the unsubscribe link in the communication."
+    ]
+   },
+   {
+    "h": "4. Legal Basis",
+    "paras": [
+     "We process your personal information on the following legal bases, as recognised under the Digital Personal Data Protection Act, 2023:",
+     "(a) Consent: where you have given clear, affirmative consent, for example for promotional communications and optional analytics.",
+     "(b) Performance of a contract: where processing is necessary to fulfil an Order, settle a payment, or discharge our obligations under the Terms & Conditions.",
+     "(c) Compliance with legal obligation: where processing is required under applicable Indian law, including maintenance of records under the GST Act and the Intermediary Guidelines and Digital Media Ethics Code Rules, 2021.",
+     "(d) Legitimate interests: where processing is necessary for purposes such as fraud prevention, network security, dispute resolution and platform improvement, provided such interests are not overridden by your rights and reasonable expectations."
+    ]
+   },
+   {
+    "h": "5. Cookies & Local Storage",
+    "paras": [
+     "The Platform uses a minimal set of cookies and browser storage mechanisms to function. We do not use cookies for cross-site advertising or behavioural profiling.",
+     "A session cookie named \"bc_session\" identifies you while you are logged in and is removed when you close your browser, unless you select the \"keep me signed in\" option, in which case it persists for up to thirty (30) days.",
+     "Your shopping cart contents are stored in your browser's local storage under the key \"bc-cart\" so that the cart survives page refreshes and accidental closure. This information is stored on your device only and is not transmitted to our servers until you proceed to checkout.",
+     "A cookie preferences indicator is stored in local storage to remember whether you have accepted or rejected optional analytics. You may clear cookies and local storage at any time through your browser settings; some Platform features may not function correctly if you do so."
+    ]
+   },
+   {
+    "h": "6. Data Sharing",
+    "paras": [
+     "We share your personal information with the following categories of recipients, only to the extent necessary for the purposes described in this Privacy Policy:",
+     "(a) Vendors: when you place an Order, the relevant Vendor receives your name, delivery address, contact number, Order details and, where provided, your GST Identification Number for the purpose of invoicing and dispatch.",
+     "(b) Transport Partners: when an Order is assigned for delivery, the assigned Transport Partner receives your name, delivery address, contact number, consignment details and pickup location.",
+     "(c) Payment gateways: for prepaid Orders, your payment instrument details are routed directly to the payment gateway and are not stored on our servers.",
+     "(d) Service providers: we engage trusted service providers for hosting, email delivery, SMS notifications, analytics and customer support, who process information on our behalf under written agreements requiring confidentiality and reasonable security practices.",
+     "(e) Government and regulatory authorities: where we are required to disclose information under applicable law, court order, or valid request from a law enforcement or regulatory authority.",
+     "We do not sell your personal information to any third party. We do not share your personal information with any third party for their own independent marketing purposes."
+    ]
+   },
+   {
+    "h": "7. Data Retention",
+    "paras": [
+     "We retain your personal information for as long as your account is active and for a reasonable period thereafter, as required by law or to defend against potential legal claims.",
+     "Order records, invoices and related financial information are retained for a period of seven (7) years from the end of the relevant financial year, in accordance with the requirements of the GST Act and the Income Tax Act, 1961.",
+     "Grievance and dispute correspondence is retained for a period of three (3) years from the closure of the matter. Logs of user activity for security and fraud-monitoring purposes are retained for a period of twelve (12) months.",
+     "When information is no longer required, we either anonymise it (in the case of statistical data) or securely delete it in accordance with our data retention schedule."
+    ]
+   },
+   {
+    "h": "8. Data Security",
+    "paras": [
+     "Hail Mary implements reasonable security practices and procedures as required under Section 43A of the Information Technology Act, 2000 and the rules made thereunder. Specific measures include:",
+     "(a) Passwords are never stored in plaintext. We use the PBKDF2 key derivation function with a per-user random salt and a high iteration count to store only an irreversible hash of your password.",
+     "(b) All data in transit between your browser and our servers is encrypted using TLS 1.2 or higher.",
+     "(c) Sensitive data at rest, including business documents and bank account numbers, is encrypted using industry-standard algorithms.",
+     "(d) Access to production systems and databases is restricted on a least-privilege basis, with multi-factor authentication and logged access for administrative actions.",
+     "(e) All user-supplied input is validated and sanitised server-side; database queries use parameterised statements to prevent SQL injection; output is escaped to prevent cross-site scripting; and forms are protected with anti-CSRF tokens and SameSite cookie attributes.",
+     "(f) Rate limiting is applied to authentication, search and other public endpoints to mitigate brute-force and abuse attempts.",
+     "(g) Security events are logged and monitored, and we conduct periodic reviews and patching of our infrastructure."
+    ]
+   },
+   {
+    "h": "9. Your Rights",
+    "paras": [
+     "Subject to applicable law, you have the following rights in relation to your personal information:",
+     "(a) Right to access: you may request a copy of the personal information we hold about you.",
+     "(b) Right to correction: you may request correction of inaccurate or incomplete information. Most information can be corrected directly through your account settings.",
+     "(c) Right to deletion: you may request deletion of your personal information, subject to our legal obligations to retain certain records (for example, GST invoices).",
+     "(d) Right to data portability: you may request an export of your personal information in a structured, machine-readable format.",
+     "(e) Right to withdraw consent: where we process your information on the basis of consent, you may withdraw that consent at any time without affecting the lawfulness of processing prior to withdrawal.",
+     "(f) Right to grievance redressal: you may file a grievance with our Grievance Officer using the contact details in Section 15.",
+     "To exercise any of these rights, please email grievance@hailmary.com from your registered email address with the subject line \"Privacy Rights Request\". We shall verify your identity and respond within thirty (30) days of receipt of a complete request."
+    ]
+   },
+   {
+    "h": "10. Vendor & Transport Partner Data",
+    "paras": [
+     "Where you are a Vendor or Transport Partner, we process additional business information as described in Section 2. This includes your GST Identification Number, PAN, bank account details and registration documents, which are necessary for onboarding, statutory compliance and settlement.",
+     "Vendor and Transport Partner business names, registered addresses and GST Identification Numbers may be displayed on the Platform (for example, on tax invoices and order tracking pages) to the extent necessary for transparency and regulatory compliance.",
+     "Hail Mary may use aggregated and anonymised information derived from Vendor and Transport Partner data to publish market statistics, industry insights and benchmark reports. Such information shall not identify any individual Vendor, Transport Partner or Buyer."
+    ]
+   },
+   {
+    "h": "11. Children's Privacy",
+    "paras": [
+     "The Platform is intended for use by businesses and individuals aged eighteen (18) years and above. We do not knowingly collect personal information from children under the age of eighteen.",
+     "If you believe that we have collected personal information from a child under eighteen, please contact us at grievance@hailmary.com. We shall take reasonable steps to delete such information and to prevent further collection."
+    ]
+   },
+   {
+    "h": "12. International Transfers",
+    "paras": [
+     "Hail Mary is an Indian company and primarily stores and processes personal information within the Republic of India. Where we engage service providers located outside India (for example, for cloud infrastructure or analytics), we do so only where such transfer is permitted under applicable Indian law and subject to appropriate safeguards.",
+     "Where cross-border transfer of personal information is necessary, we ensure that the recipient is bound by written contractual obligations to protect the information to a standard no lower than that required under Indian law."
+    ]
+   },
+   {
+    "h": "13. Third-Party Links",
+    "paras": [
+     "The Platform may contain links to third-party websites, payment gateways and logistics tracking portals that are not operated by Hail Mary. We are not responsible for the privacy practices or content of such third-party websites.",
+     "We encourage you to review the privacy policies of any third-party websites you visit through links from the Platform. This Privacy Policy does not apply to such third-party websites."
+    ]
+   },
+   {
+    "h": "14. Changes to Policy",
+    "paras": [
+     "We may update this Privacy Policy from time to time. The most current version will always be available on the Platform, with the \"Last updated\" date shown at the top of this document.",
+     "For material changes that affect your rights, we shall provide notice through the Platform or by email to your registered address at least seven (7) days before the changes take effect.",
+     "Continued use of the Platform after the effective date of any revised Privacy Policy constitutes your acceptance of the revised policy."
+    ]
+   },
+   {
+    "h": "15. Data Breach Notification",
+    "paras": [
+     "In the event of a personal data breach (as defined under the Digital Personal Data Protection Act, 2023), Hail Mary shall notify the Data Protection Board of India and each affected Data Principal without undue delay, and in any event not later than seventy-two (72) hours after becoming aware of the breach, unless the breach is unlikely to result in harm to the affected individuals.",
+     "Our breach notification shall describe the nature of the breach, the likely consequences, the measures taken or proposed to mitigate the breach, and the measures recommended for you to protect yourself. We shall also take reasonable steps to remediate the breach and prevent recurrence.",
+     "Where the breach is likely to result in a risk to the rights or freedoms of individuals, we shall communicate the breach to affected users by email to their registered address and by a prominent notice on the Platform, in addition to notifying the Data Protection Board."
+    ]
+   },
+   {
+    "h": "16. Automated Decision-Making & Profiling",
+    "paras": [
+     "Hail Mary does not engage in solely automated decision-making that produces legal or similarly significant effects on you, except where permitted by applicable law and with your explicit consent. Any automated processing we conduct (such as fraud detection or order routing) is subject to human review upon your request.",
+     "We do not create profiles of individuals for the purpose of selling or disclosing such profiles to third parties. Aggregated and anonymised analytics are used solely to improve the Platform and are not attributable to any identifiable individual."
+    ]
+   },
+   {
+    "h": "17. Consent Management & Withdrawal",
+    "paras": [
+     "Where we process your personal information on the basis of consent, you may withdraw that consent at any time. Withdrawal of consent shall not affect the lawfulness of processing based on consent before its withdrawal.",
+     "You can manage your consent preferences through your account settings on the Platform, or by emailing grievance@hailmary.com. We process consent withdrawal requests within forty-eight (48) hours of receipt.",
+     "Hail Mary supports the principles of consent delegation and consent revocation as envisaged under the Digital Personal Data Protection Act, 2023, and shall integrate with Consent Manager platforms as and when the relevant rules are notified."
+    ]
+   },
+   {
+    "h": "18. Nominee & Posthumous Rights",
+    "paras": [
+     "In accordance with the Digital Personal Data Protection Act, 2023, you may nominate, in accordance with the procedure specified on the Platform, another individual to exercise your rights under this Privacy Policy in the event of your death or incapacity.",
+     "To nominate an individual, please email grievance@hailmary.com from your registered email address with the nominee’s name, relationship and contact details. We shall verify and record the nomination in your account."
+    ]
+   },
+   {
+    "h": "19. Contact / Grievance Officer",
+    "paras": [
+     "If you have any questions, concerns, requests or grievances regarding this Privacy Policy or the processing of your personal information, please contact our Grievance Officer:",
+     "Name: Ms. A. Sharma, Grievance Officer, Hail Mary Technologies Pvt. Ltd. Email: grievance@hailmary.com. Postal address: Registered Office, New Delhi, India.",
+     "Our Grievance Officer shall acknowledge your complaint within twenty-four (24) working hours and shall resolve it within thirty (30) days of receipt, in accordance with applicable Indian law. If you are not satisfied with the resolution, you may escalate your complaint to the Data Protection Board of India or approach the appropriate forum as permitted under law."
+    ]
+   }
+  ]
+ },
+ "IP": {
+  "title": "IT & IP Protection Policy",
+  "subtitle": "Hail Mary Technologies Pvt. Ltd. — Information Technology & Intellectual Property",
+  "updated": "15 January 2025",
+  "sections": [
+   {
+    "h": "1. Purpose & Scope",
+    "paras": [
+     "This Information Technology & Intellectual Property Protection Policy (\"IT/IP Policy\" or \"Policy\") of Hail Mary Technologies Pvt. Ltd. (\"Hail Mary\", \"we\", \"us\", \"our\") sets out the rules governing the ownership, use and protection of intellectual property rights, content, data and information technology assets associated with the Hail Mary platform, mobile application and related services (collectively, the \"Platform\").",
+     "This Policy applies to all users of the Platform, including Buyers, Vendors, Transport Partners, Sales Representatives, visitors and any third party that accesses, links to, or interacts with the Platform.",
+     "This Policy is incorporated into, and forms an integral part of, our Terms & Conditions. Capitalised terms used but not defined in this Policy shall have the meaning ascribed to them in the Terms & Conditions."
+    ]
+   },
+   {
+    "h": "2. Intellectual Property Ownership",
+    "paras": [
+     "All intellectual property rights in and to the Platform, including but not limited to the source code, object code, database structure, schema, design, layout, user interface, the \"Hail Mary\" word mark and logo, all original content authored by Hail Mary (including this Policy, our Terms & Conditions and our Privacy Policy), and all modifications, enhancements and derivative works thereof, are and shall remain the exclusive property of Hail Mary Technologies Pvt. Ltd.",
+     "Nothing in these Terms or on the Platform shall be construed as granting you any right, title or interest in or to the Platform or any Hail Mary intellectual property, except for the limited, revocable, non-exclusive, non-transferable licence to access and use the Platform for its intended purpose, granted to you solely during the period that your account is in good standing.",
+     "You shall not remove, alter or obscure any copyright, trademark or other proprietary notices displayed on the Platform."
+    ]
+   },
+   {
+    "h": "3. Vendor Content & Licences",
+    "paras": [
+     "As a Vendor, you retain ownership of the intellectual property rights in your product titles, descriptions, specifications, images, brand names, logos and any other content you submit to the Platform (\"Vendor Content\").",
+     "By submitting Vendor Content to the Platform, you grant Hail Mary a non-exclusive, royalty-free, worldwide, sub-licensable licence to host, store, reproduce, display, perform, distribute, modify (for technical compatibility only) and otherwise use the Vendor Content for the purpose of operating, marketing and improving the Platform and fulfilling Orders.",
+     "You represent and warrant that: (a) you own or otherwise have all necessary rights, licences and consents to submit the Vendor Content and to grant the licence above; (b) the Vendor Content does not and shall not infringe the intellectual property, privacy, publicity, contractual or other rights of any third party; and (c) the Vendor Content complies with all applicable Indian laws.",
+     "You are solely responsible for ensuring that product images do not contain watermarks, logos or trademarks of third parties (including other e-commerce platforms) without authorisation, and that you have the right to use any brand names, model numbers or trade dress included in your listings."
+    ]
+   },
+   {
+    "h": "4. Copyright & Information Technology Act Compliance",
+    "paras": [
+     "Hail Mary respects the intellectual property rights of others and complies with the Copyright Act, 1957 and the Information Technology Act, 2000 (including the Copyright (Amendment) Act, 2012 which addresses digital rights management and online infringement).",
+     "We respond to valid notices of alleged copyright infringement in accordance with the procedure set out in Section 10 below. Repeat infringers shall have their access to the Platform terminated in appropriate circumstances.",
+     "Hail Mary shall, upon receipt of a written notice from any person aggrieved by any content hosted on the Platform, act within thirty-six (36) hours of receipt of the notice to disable access to the alleged infringing content, in accordance with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021."
+    ]
+   },
+   {
+    "h": "5. Trademarks",
+    "paras": [
+     "\"Hail Mary\", the Hail Mary logo and all related marks, trade dress and product names are trademarks or registered trademarks of Hail Mary Technologies Pvt. Ltd. in India and other jurisdictions.",
+     "You shall not use any Hail Mary trademark, logo or trade dress without our prior written consent. You shall not use any meta tag, hidden text or keyword that incorporates a Hail Mary trademark.",
+     "Vendor brand names and logos submitted to the Platform remain the property of the respective Vendors. Vendors authorise Hail Mary to display their trademarks on the Platform solely for the purpose of marketing their products.",
+     "Hail Mary shall promptly investigate any notice of trademark infringement received from a third party and shall take appropriate action, including removal of the infringing content and, in case of repeat infringement, termination of the Vendor account."
+    ]
+   },
+   {
+    "h": "6. Prohibited Use",
+    "paras": [
+     "You shall not access or use the Platform in any manner that could damage, disable, overburden or impair the Platform, or interfere with any other user's use of the Platform. Prohibited activities include, without limitation:"
+    ],
+    "list": [
+     "scraping, crawling, mirroring or otherwise extracting data from the Platform, whether manually or through automated tools, bots, spiders or scripts, except through APIs that we may publish and subject to their terms of use;",
+     "reverse engineering, decompiling, disassembling or otherwise attempting to derive the source code, schema, internal structure or sequence of the Platform, except to the extent expressly permitted under applicable Indian law;",
+     "submitting, transmitting or attempting to submit any virus, worm, trojan, ransomware, malicious code or any other file or program designed to interrupt, destroy or limit the functionality of the Platform;",
+     "attempting unauthorised access to the Platform, its databases, APIs, administrative interfaces or supporting infrastructure, including by credential stuffing, brute-force attacks, SQL injection, cross-site scripting, cross-site request forgery or session hijacking;",
+     "launching or facilitating any denial-of-service or distributed denial-of-service (DDoS) attack against the Platform;",
+     "intercepting, monitoring or altering communications between the Platform and its users;",
+     "using the Platform to upload, store or distribute any content that infringes the intellectual property, privacy or other rights of any third party; and",
+     "evading or attempting to evade any rate limiting, security, anti-fraud or other technical protection measures deployed by Hail Mary."
+    ]
+   },
+   {
+    "h": "7. Information Technology Act, 2000 Compliance",
+    "paras": [
+     "Hail Mary operates the Platform as an \"intermediary\" within the meaning of Section 2(1)(w) of the Information Technology Act, 2000 (the \"IT Act\"). Accordingly, Hail Mary shall be entitled to the safe harbour protection available under Section 79 of the IT Act, provided it complies with the conditions set out therein and in the rules made under the IT Act.",
+     "Hail Mary implements reasonable security practices and procedures in accordance with Section 43A of the IT Act and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, as described in Section 9 of this Policy and in Section 8 of our Privacy Policy.",
+     "Hail Mary supports the use of electronic signatures and electronic records in accordance with Sections 3, 4 and 5 of the IT Act, and contracts, invoices and other records generated through the Platform shall have the same legal validity as paper documents, where applicable.",
+     "Hail Mary shall comply with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, including the obligations to publish terms of service, privacy policy, and to appoint a Grievance Officer whose contact details are set out in Section 13 below."
+    ]
+   },
+   {
+    "h": "8. Data Protection & Breach Response",
+    "paras": [
+     "Hail Mary shall take all reasonable measures to protect the personal information and sensitive personal data or information processed through the Platform, in accordance with Section 43A of the IT Act and the rules made thereunder.",
+     "In the event of a personal data breach that is likely to cause harm to any data principal, Hail Mary shall, as soon as reasonably practicable and in any event within seventy-two (72) hours of becoming aware of the breach: (a) notify the affected data principals of the nature of the breach, the personal information involved, the steps being taken to mitigate harm and the contact details of our Grievance Officer; (b) notify the Data Protection Board of India or such other authority as may be required under applicable law; and (c) take immediate steps to contain and remediate the breach.",
+     "Hail Mary maintains an incident response plan that includes detection, containment, eradication, recovery and post-incident review. All security incidents are logged and reviewed by our internal security team."
+    ]
+   },
+   {
+    "h": "9. Cybersecurity Measures",
+    "paras": [
+     "Hail Mary implements a layered defence-in-depth approach to protect the Platform and user information. Specific measures include:"
+    ],
+    "list": [
+     "Rate limiting: authentication, password reset, search and other public endpoints are subject to per-IP and per-account rate limits to mitigate brute-force, credential stuffing and enumeration attacks.",
+     "Input validation and sanitisation: all user-supplied input is validated and sanitised on the server side against strict allowlists; client-side validation is used only for user experience and is never relied upon for security.",
+     "SQL injection prevention: all database queries are constructed using parameterised statements and prepared statements; raw string concatenation of user input into queries is prohibited.",
+     "Cross-site scripting (XSS) prevention: output is escaped in accordance with the context (HTML, attribute, JavaScript, URL), and a strict Content Security Policy is enforced to limit the sources from which scripts and other active content can be loaded.",
+     "Cross-site request forgery (CSRF) prevention: state-changing requests require an anti-CSRF token bound to the user session; cookies are set with the SameSite=Lax attribute by default and SameSite=Strict where appropriate.",
+     "Secure password storage: passwords are hashed using the PBKDF2 key derivation function with a per-user random salt and a sufficiently high iteration count, and are never stored or logged in plaintext.",
+     "Transport layer security: all traffic between the user and the Platform is encrypted using TLS 1.2 or higher; HSTS is enabled to enforce HTTPS.",
+     "Access controls: access to production systems is granted on a least-privilege basis and protected with multi-factor authentication; privileged actions are logged and reviewed.",
+     "Audit logging: authentication events, administrative actions, payment events and content takedown actions are logged and retained for a minimum of twelve (12) months for investigation and compliance purposes.",
+     "Dependency management: third-party libraries are tracked and updated in response to disclosed vulnerabilities; security advisories are monitored and patches are applied within defined service-level commitments."
+    ]
+   },
+   {
+    "h": "10. User-Generated Content & Takedown",
+    "paras": [
+     "Hail Mary permits Vendors and other users to submit content to the Platform, including product listings, images, reviews and messages (\"User-Generated Content\"). Hail Mary does not actively monitor User-Generated Content but shall act expeditiously upon receiving a valid notice of unlawful or infringing content.",
+     "Any person aggrieved by User-Generated Content hosted on the Platform may submit a written complaint to our Grievance Officer at grievance@hailmary.com. The complaint must include: (a) the name and contact details of the complainant; (b) the specific URL or location of the alleged content; (c) a clear description of the alleged violation, including the legal or rights basis for the complaint; and (d) a good-faith statement that the complaint is accurate and that the complainant is authorised to act on behalf of the rights holder, where applicable.",
+     "Upon receipt of a valid complaint, Hail Mary shall acknowledge the complaint within twenty-four (24) working hours and shall take action, including disabling access to the alleged content, within thirty-six (36) hours of receipt, in accordance with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021.",
+     "Where a Vendor disagrees with a takedown, the Vendor may submit a counter-notice to grievance@hailmary.com. Hail Mary shall evaluate the counter-notice and may restore the content where appropriate, in accordance with applicable law.",
+     "Hail Mary reserves the right to remove any content, suspend any account, or terminate access to the Platform, in its sole discretion, where the content is unlawful, infringing, defamatory, obscene, or otherwise in violation of these Terms or applicable law."
+    ]
+   },
+   {
+    "h": "11. Indemnification for IP Infringement",
+    "paras": [
+     "Each Vendor shall indemnify and hold harmless Hail Mary, its directors, officers, employees and affiliates from and against any and all claims, demands, actions, losses, damages, liabilities, costs and expenses (including reasonable legal fees) arising out of or in connection with any claim that the Vendor Content submitted by the Vendor infringes the intellectual property, privacy, publicity or other rights of any third party.",
+     "If Hail Mary receives a notice of infringement relating to Vendor Content, Hail Mary may, in addition to disabling access under Section 10, withhold the settlement proceeds of the affected Order pending resolution of the claim.",
+     "Hail Mary reserves the right, at its own expense, to assume the exclusive defence and control of any matter subject to indemnification by the Vendor, in which case the Vendor shall cooperate with Hail Mary in asserting any available defences."
+    ]
+   },
+   {
+    "h": "12. Reporting Violations",
+    "paras": [
+     "If you become aware of any actual or suspected violation of this Policy, including unauthorised access to the Platform, infringement of Hail Mary intellectual property, or use of the Platform to infringe the rights of any third party, please report it promptly to grievance@hailmary.com with the subject line \"IT/IP Violation Report\".",
+     "Reports may be submitted anonymously where permitted by applicable law. Hail Mary shall investigate all credible reports and shall take appropriate action, including legal action where warranted.",
+     "Hail Mary shall not retaliate against any person who, in good faith, reports a suspected violation of this Policy."
+    ]
+   },
+   {
+    "h": "13. Contact (Grievance Officer)",
+    "paras": [
+     "For any questions, notices or complaints regarding this IT & IP Protection Policy, please contact our Grievance Officer:",
+     "Name: Ms. A. Sharma, Grievance Officer, Hail Mary Technologies Pvt. Ltd. Email: grievance@hailmary.com. Postal address: Registered Office, New Delhi, India.",
+     "Our Grievance Officer shall acknowledge your complaint within twenty-four (24) working hours and shall resolve it within fifteen (15) working days of receipt, in accordance with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021."
+    ]
+   }
+  ]
+ },
+ "REFUND": {
+  "title": "Refund & Exchange Policy",
+  "subtitle": "Hail Mary Technologies Pvt. Ltd. — No refunds, replacement exchanges only",
+  "updated": "24 December 2025",
+  "sections": [
+   {
+    "h": "1. Our Policy in One Line",
+    "paras": [
+     "Hail Mary does not offer monetary refunds on any order. Instead, we stand behind every product with a replacement exchange: if anything arrives broken, does not match what you ordered, or simply does not work for you once you see it, we will exchange it for a new, relevant replacement product.",
+     "This policy applies to all Orders placed through the Platform, whether prepaid or Cash on Delivery, and to every product category — furniture, lighting, decor, kitchenware and hardware."
+    ]
+   },
+   {
+    "h": "2. When You Can Request an Exchange",
+    "paras": [
+     "You may raise an exchange request in any of the following situations:"
+    ],
+    "list": [
+     "Broken or damaged in transit — the product (or any part of it) arrived cracked, chipped, dented, non-functional or otherwise broken when you opened the consignment;",
+     "Mismatch — the item delivered differs from what you ordered: wrong product, wrong size, wrong colour, wrong specification, wrong quantity, or materially different from the listing description and images shown on the Platform;",
+     "Not to your liking — the product is in perfect condition, but once you have it in hand you realise it does not suit your space, project or requirement, and you would prefer a different item instead."
+    ]
+   },
+   {
+    "h": "3. How the Exchange Works",
+    "paras": [
+     "Raise the request: open the order in \"My Orders\" and tap \"Request exchange\", or write to grievance@hailmary.com within seven (7) days of delivery, describing the issue and attaching photographs (a photo of the broken or mismatched item speeds everything up);",
+     "We verify: our team reviews the request, confirms the order details with the Vendor and, where needed, arranges a reverse pickup of the original item;",
+     "You choose the replacement: pick a new, relevant product of comparable value from the same or a related category. If the replacement you want costs more, you only pay the difference; if it costs less, the balance is credited to your Hail Mary account for your next order — never refunded as money to your bank;",
+     "We deliver: the replacement is shipped through a verified transport partner with full tracking, exactly like your original order."
+    ]
+   },
+   {
+    "h": "4. Condition of the Original Item",
+    "paras": [
+     "For broken or mismatched items, keep the product, its packaging and the invoice as received until we complete verification — do not dispose of the damaged pieces, as photographs of the original condition are part of the evidence.",
+     "For \"not to my liking\" exchanges, the item must be unused, undamaged and returned in its original packaging with all accessories, fittings and manuals intact. Items that have been used, assembled beyond trial, altered, or damaged after delivery cannot be exchanged.",
+     "Bulk and made-to-order items (custom sizes, custom finishes, branded production runs) qualify for exchange only in the broken or mismatched cases — a change of mind on custom production is not exchangeable, because the item cannot be resold. Your sales representative will flag custom items as non-mind-change at the time of order."
+    ]
+   },
+   {
+    "h": "5. Timelines",
+    "paras": [
+     "Report within: 7 days of delivery (48 hours for concealed damage found after opening the consignment, as per Section 10 of the Terms);",
+     "Verification: up to 3 working days from your request, including any reverse pickup;",
+     "Replacement dispatch: within 7 working days of verification, subject to stock with the Vendor. If the exact or equivalent item is out of stock, we will offer the closest relevant alternative, or credit your Hail Mary account for the full value of the item."
+    ]
+   },
+   {
+    "h": "6. What Is NOT Covered",
+    "paras": [
+     "Monetary refunds — Hail Mary does not refund money to any payment instrument for any reason, including cancelled orders after dispatch, price drops after purchase, or exchanges completed successfully. Value from an exchange for a lower-priced replacement always returns to your Hail Mary account credit, not to your bank;",
+     "Normal bulk-trade imperfections — minor colour variation between production batches, natural grain or polish variation in wood, and hand-crafted irregularity within industry tolerance are characteristics of wholesale merchandise and are not treated as defects;",
+     "Damage caused after delivery — mishandling by your staff, damage during your own onward transport, storage or assembly, or wear arising from commercial use is outside this policy;",
+     "Items exchanged already — each order line allows one exchange; the replacement item itself is not exchangeable for another change of mind, though it remains covered if it arrives broken or mismatched."
+    ]
+   },
+   {
+    "h": "7. Account Credit",
+    "paras": [
+     "Where this policy provides for account credit (a lower-priced replacement, or an out-of-stock exchange), the credit is applied to your Hail Mary buyer account, has no expiry, and can be used against any future Order on the Platform. Account credit is not transferable, is not convertible to cash and is not refundable."
+    ]
+   },
+   {
+    "h": "8. Questions & Escalation",
+    "paras": [
+     "For any question about an exchange, write to grievance@hailmary.com with your order number. Our Grievance Officer acknowledges complaints within twenty-four (24) working hours and resolves them within fifteen (15) working days, in accordance with the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021.",
+     "This policy is part of our Terms & Conditions. Where anything in this policy conflicts with the Terms, the Terms prevail. Capitalised terms have the meanings given in the Terms & Conditions."
+    ]
+   }
+  ]
+ }
+}

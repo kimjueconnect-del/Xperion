@@ -1,0 +1,130 @@
+[
+ {
+  "name": "शिशम लाकूड डायनिंग खुर्ची",
+  "slug": "sheesham-wood-dining-chair",
+  "description": "खरेदी दिसणारी शिशम (भारतीय रोझवुड) डायनिंग खुर्ची ज्याचा नैसर्गिक फिनिश आणि मजबूत मोर्टाइस-अँड-टेनॉन जॉइनरी आहे. ४च्या सेटमध्ये विकली जाते. रेस्टॉरंट्स, बॅन्क्वेट्स आणि बल्क होम फर्निशिंगसाठी उत्तम.",
+  "categoryName": "फर्निचर",
+  "unit": "४चा सेट",
+  "specs": "[{\"label\":\"मटेरियल\",\"value\":\"शिशम वूड\"},{\"label\":\"फिनिश\",\"value\":\"नॅचरल मॅट\"},{\"label\":\"वजन (प्रति खुर्ची)\",\"value\":\"७.५ किलो\"},{\"label\":\"व्हारंटी\",\"value\":\"१२ महिने\"}]"
+ },
+ {
+  "name": "डेकोरेटिव्ह राउंड वॉल मिरर",
+  "slug": "decorative-round-wall-mirror",
+  "description": "एंटिक ब्रास फिनिश असलेले मेटल-फ्रेम्ड राउंड वॉल मिरर. ६०cm व्यासाचे. इंटीरियर, हॉटेल आणि रिटेल डेकोरसाठी.",
+  "categoryName": "होम डेकोर",
+  "unit": "तुकडा",
+  "specs": "[{\"label\":\"व्यास\",\"value\":\"60 cm\"},{\"label\":\"फ्रेम\",\"value\":\"मेटल एंटिक ब्रास\"},{\"label\":\"ग्लास\",\"value\":\"5mm फ्लोट\"},{\"label\":\"माउंटिंग\",\"value\":\"वॉल माउंट\"}]"
+ },
+ {
+  "name": "LED स्ट्रिप लाइट (५ मीटर रोल, RGB)",
+  "slug": "led-strip-light-5m-rgb",
+  "description": "५-मीटर RGB LED स्ट्रिप रिमोट आणि ४४-की कंट्रोलरसह. स्वतः-चिपकणारा बॅकिंग. अॅसेंट लाइटिंग, रिटेल डिस्प्ले आणि इव्हेंटसाठी.",
+  "categoryName": "लाइटिंग आणि इलेक्ट्रिकल",
+  "unit": "१० च्या बॉक्स",
+  "specs": "[{\"label\":\"लांबी\",\"value\":\"५ मी / रोल\"},{\"label\":\"रंग\",\"value\":\"RGB\"},{\"label\":\"व्होल्टेज\",\"value\":\"१२V\"},{\"label\":\"रिमोट\",\"value\":\"४४-की\"}]"
+ },
+ {
+  "name": "Modular Switch Board (8 Module)",
+  "slug": "modular-switch-board-8-module",
+  "description": "ISI-marked modular switch board with 8 modules. Fire-retardant polycarbonate, silver-alloy contacts. Bulk pack for electricians and builders.",
+  "categoryName": "Lighting & Electrical",
+  "unit": "box of 20",
+  "specs": "[{\"label\":\"Modules\",\"value\":\"8\"},{\"label\":\"Certification\",\"value\":\"ISI\"},{\"label\":\"Material\",\"value\":\"Polycarbonate\"},{\"label\":\"Current\",\"value\":\"10A\"}]"
+ },
+ {
+  "name": "LED Ceiling Light Panel (24W)",
+  "slug": "led-ceiling-light-panel-24w",
+  "description": "Square 24W LED ceiling panel with cool-daylight output. Slim recessed design, 50,000 hour life. For offices, showrooms and commercial spaces.",
+  "categoryName": "Lighting & Electrical",
+  "unit": "box of 10",
+  "specs": "[{\"label\":\"Power\",\"value\":\"24W\"},{\"label\":\"Colour\",\"value\":\"Cool Daylight 6500K\"},{\"label\":\"Size\",\"value\":\"30 x 30 cm\"},{\"label\":\"Life\",\"value\":\"50,000 hrs\"}]"
+ },
+ {
+  "name": "Decorative Round Wall Mirror",
+  "slug": "decorative-round-wall-mirror",
+  "description": "Metal-framed round wall mirror with antique brass finish. 60cm diameter. For interiors, hotels and retail decor.",
+  "categoryName": "Home Decor",
+  "unit": "piece",
+  "specs": "[{\"label\":\"Diameter\",\"value\":\"60 cm\"},{\"label\":\"Frame\",\"value\":\"Metal Antique Brass\"},{\"label\":\"Glass\",\"value\":\"5mm Float\"},{\"label\":\"Mounting\",\"value\":\"Wall Mount\"}]"
+ },
+ {
+  "name": "Stainless Steel Cookware Set (7 pc)",
+  "slug": "stainless-steel-cookware-set-7pc",
+  "description": "7-piece stainless steel cookware set — saucepans, kadhai, frying pan with glass lids. Food-grade SS304. For hostels, canteens and reselling.",
+  "categoryName": "Kitchen & Cookware",
+  "unit": "set",
+  "specs": "[{\"label\":\"Pieces\",\"value\":\"7\"},{\"label\":\"Material\",\"value\":\"SS304\"},{\"label\":\"Lids\",\"value\":\"Glass\"},{\"label\":\"Base\",\"value\":\"Encapsulated\"}]"
+ },
+ {
+  "name": "High-Speed Ceiling Fan (1200mm)",
+  "slug": "high-speed-ceiling-fan-1200mm",
+  "description": "1200mm high-speed ceiling fan with copper motor, 5-star rated. Pull-cord regulator. Bulk carton for builders and contractors.",
+  "categoryName": "Lighting & Electrical",
+  "unit": "carton of 6",
+  "specs": "[{\"label\":\"Sweep\",\"value\":\"1200 mm\"},{\"label\":\"Rating\",\"value\":\"5 Star\"},{\"label\":\"Motor\",\"value\":\"Copper\"},{\"label\":\"Speed\",\"value\":\"350 RPM\"}]"
+ },
+ {
+  "name": "Executive Office Chair",
+  "slug": "executive-office-chair",
+  "description": "High-back executive office chair with lumbar support, padded armrests and 360-degree swivel. Breathable mesh back. For corporate fitouts and BPO setups.",
+  "categoryName": "Furniture",
+  "unit": "piece",
+  "specs": "[{\"label\":\"Back\",\"value\":\"High-back Mesh\"},{\"label\":\"Armrest\",\"value\":\"Padded\"},{\"label\":\"Base\",\"value\":\"Nylon 5-star\"},{\"label\":\"Warranty\",\"value\":\"12 months\"}]"
+ },
+ {
+  "name": "Solid Wood Coffee Table",
+  "slug": "solid-wood-coffee-table",
+  "description": "Solid mango wood coffee table with a lower shelf. Natural grain finish. For lounges, cafes and home interiors.",
+  "categoryName": "Furniture",
+  "unit": "piece",
+  "specs": "[{\"label\":\"Material\",\"value\":\"Mango Wood\"},{\"label\":\"Dimensions\",\"value\":\"110 x 60 cm\"},{\"label\":\"Finish\",\"value\":\"Natural\"},{\"label\":\"Shelf\",\"value\":\"Yes\"}]"
+ },
+ {
+  "name": "Blackout Curtain Fabric Roll",
+  "slug": "blackout-curtain-fabric-roll",
+  "description": "100% polyester blackout curtain fabric, 280cm width, sold per meter. Blocks 99% light. For hotels and commercial interiors.",
+  "categoryName": "Home Decor",
+  "unit": "per meter",
+  "specs": "[{\"label\":\"Width\",\"value\":\"280 cm\"},{\"label\":\"Material\",\"value\":\"Polyester\"},{\"label\":\"Light Block\",\"value\":\"99%\"},{\"label\":\"Care\",\"value\":\"Machine Wash\"}]"
+ },
+ {
+  "name": "LED Strip Light (5m Roll, RGB)",
+  "slug": "led-strip-light-5m-rgb",
+  "description": "5-meter RGB LED strip with remote and 44-key controller. Self-adhesive backing. For accent lighting, retail displays and events.",
+  "categoryName": "Lighting & Electrical",
+  "unit": "box of 10",
+  "specs": "[{\"label\":\"Length\",\"value\":\"5 m / roll\"},{\"label\":\"Colour\",\"value\":\"RGB\"},{\"label\":\"Voltage\",\"value\":\"12V\"},{\"label\":\"Remote\",\"value\":\"44-key\"}]"
+ },
+ {
+  "name": "Polished Granite Floor Tiles",
+  "slug": "polished-granite-floor-tiles",
+  "description": "Polished granite floor tiles, 2x2 ft, 18mm thickness. Premium black galaxy finish. For lobbies, commercial flooring and villas.",
+  "categoryName": "Building & Hardware",
+  "unit": "box of 4 (16 sqft)",
+  "specs": "[{\"label\":\"Size\",\"value\":\"2 x 2 ft\"},{\"label\":\"Thickness\",\"value\":\"18 mm\"},{\"label\":\"Finish\",\"value\":\"Polished\"},{\"label\":\"Grade\",\"value\":\"Premium\"}]"
+ },
+ {
+  "name": "Brass Door Handle Set",
+  "slug": "brass-door-handle-set",
+  "description": "Solid brass door handle set with latch and keys. Antique finish. Sold as complete door sets. For hotels, offices and bulk residential.",
+  "categoryName": "Building & Hardware",
+  "unit": "set",
+  "specs": "[{\"label\":\"Material\",\"value\":\"Solid Brass\"},{\"label\":\"Finish\",\"value\":\"Antique\"},{\"label\":\"Includes\",\"value\":\"Handle + Latch + Keys\"},{\"label\":\"Warranty\",\"value\":\"24 months\"}]"
+ },
+ {
+  "name": "Glass Top Dining Table Set (6 Seater)",
+  "slug": "glass-top-dining-table-set-6-seater",
+  "description": "6-seater dining set with 8mm tempered glass top and 6 upholstered chairs. Stainless steel frame. For dining halls and banquets.",
+  "categoryName": "Furniture",
+  "unit": "set",
+  "specs": "[{\"label\":\"Seater\",\"value\":\"6\"},{\"label\":\"Top\",\"value\":\"8mm Tempered Glass\"},{\"label\":\"Frame\",\"value\":\"Stainless Steel\"},{\"label\":\"Warranty\",\"value\":\"12 months\"}]"
+ },
+ {
+  "name": "Power Extension Strip (6 Socket)",
+  "slug": "power-extension-strip-6-socket",
+  "description": "6-socket power extension strip with master switch, individual indicators and 3-meter cord. Surge protected. For offices and IT setups.",
+  "categoryName": "Lighting & Electrical",
+  "unit": "box of 12",
+  "specs": "[{\"label\":\"Sockets\",\"value\":\"6\"},{\"label\":\"Cord\",\"value\":\"3 meter\"},{\"label\":\"Protection\",\"value\":\"Surge + Fuse\"},{\"label\":\"Switch\",\"value\":\"Master + Individual\"}]"
+ }
+]

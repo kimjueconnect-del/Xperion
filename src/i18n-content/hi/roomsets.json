@@ -1,0 +1,860 @@
+[
+ {
+  "id": "rs1",
+  "slug": "luxury-master-bedroom",
+  "name": "Luxury Master Bedroom Set",
+  "roomType": "bedroom",
+  "roomTypeLabel": "Bedroom",
+  "style": "luxury",
+  "styleLabel": "Luxury",
+  "priceTier": "luxury",
+  "image": "/room-sets/bedroom-luxe.png",
+  "description": "A complete luxury master bedroom featuring a king-size storage bed, premium mattress, bedside tables with lamps, a designer rug, wall painting, and coordinated bedsheets. Every item in the image is included.",
+  "designerNote": "This set is designed for hotel suites and premium residential master bedrooms. The warm lighting palette and natural wood tones create a welcoming yet upscale atmosphere. The storage bed maximizes utility without compromising on aesthetics — ideal for spaces where every square foot matters.",
+  "suitableFor": [
+   "hotel",
+   "home",
+   "resort"
+  ],
+  "roomSize": "180-250 sq ft",
+  "items": [
+   {
+    "name": "King Size Storage Bed (Engineered Wood)",
+    "category": "Furniture",
+    "price": 24500,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Hydraulic box storage, premium laminate finish, anti-scratch surface."
+   },
+   {
+    "name": "Premium Memory Foam Mattress (King)",
+    "category": "Bedding",
+    "price": 18500,
+    "qty": 1,
+    "role": "Comfort",
+    "description": "Orthopedic memory foam, 8-inch thickness, breathable cover."
+   },
+   {
+    "name": "Bedside Table with Drawer (Pair)",
+    "category": "Furniture",
+    "price": 6800,
+    "qty": 2,
+    "role": "Functional",
+    "description": "Matched finish, smooth-gliding drawers, compact footprint."
+   },
+   {
+    "name": "Table Lamp with Warm LED (Pair)",
+    "category": "Lighting",
+    "price": 2400,
+    "qty": 2,
+    "role": "Ambient",
+    "description": "Fabric shade, warm-white LED, touch-sensitive switch."
+   },
+   {
+    "name": "Designer Area Rug (6x4 ft)",
+    "category": "Decor",
+    "price": 5200,
+    "qty": 1,
+    "role": "Accent",
+    "description": "Hand-tufted, stain-resistant, non-slip backing."
+   },
+   {
+    "name": "Framed Wall Painting (Large)",
+    "category": "Decor",
+    "price": 4500,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Canvas print, wooden frame, ready to hang."
+   },
+   {
+    "name": "Premium Cotton Bedsheet Set (King)",
+    "category": "Bedding",
+    "price": 2800,
+    "qty": 2,
+    "role": "Essential",
+    "description": "300 TC cotton, 2 pillow covers, 1 bedsheet, 1 duvet cover."
+   },
+   {
+    "name": "Blackout Curtains (Pair, 7ft)",
+    "category": "Decor",
+    "price": 3600,
+    "qty": 1,
+    "role": "Functional",
+    "description": "99% light block, thermal insulated, machine washable."
+   }
+  ]
+ },
+ {
+  "id": "rs2",
+  "slug": "minimal-scandinavian-bedroom",
+  "name": "Minimal Scandinavian Bedroom Set",
+  "roomType": "bedroom",
+  "roomTypeLabel": "Bedroom",
+  "style": "minimal",
+  "styleLabel": "Minimal",
+  "priceTier": "budget",
+  "image": "/room-sets/bedroom-minimal.png",
+  "description": "A clean, minimal bedroom with a single bed, study desk, bookshelf, wall art, and a rug. Perfect for guest rooms, hostels, or compact apartments.",
+  "designerNote": "Scandinavian minimalism maximizes perceived space through clean lines and natural light. This set is ideal for guest rooms, PG accommodations, and compact city apartments where space is at a premium but style should not be compromised.",
+  "suitableFor": [
+   "home",
+   "hostel",
+   "guesthouse"
+  ],
+  "roomSize": "80-120 sq ft",
+  "items": [
+   {
+    "name": "Single Bed with Storage (Wood)",
+    "category": "Furniture",
+    "price": 14500,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Sheesham wood, hydraulic storage, natural matte finish."
+   },
+   {
+    "name": "Memory Foam Mattress (Single)",
+    "category": "Bedding",
+    "price": 8500,
+    "qty": 1,
+    "role": "Comfort",
+    "description": "6-inch memory foam, breathable cover, orthopedic support."
+   },
+   {
+    "name": "Study Desk with Shelf",
+    "category": "Furniture",
+    "price": 5200,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Mango wood, lower shelf, natural grain finish."
+   },
+   {
+    "name": "Wall Bookshelf (Floating)",
+    "category": "Furniture",
+    "price": 3400,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Wall-mounted, 3 tiers, invisible brackets."
+   },
+   {
+    "name": "Minimal Wall Art Set (3 pieces)",
+    "category": "Decor",
+    "price": 2200,
+    "qty": 1,
+    "role": "Accent",
+    "description": "Framed minimalist prints, ready to hang."
+   },
+   {
+    "name": "Cotton Area Rug (4x3 ft)",
+    "category": "Decor",
+    "price": 1800,
+    "qty": 1,
+    "role": "Accent",
+    "description": "Washable cotton, neutral tones, non-slip backing."
+   },
+   {
+    "name": "Cotton Bedsheet Set (Single)",
+    "category": "Bedding",
+    "price": 1500,
+    "qty": 1,
+    "role": "Essential",
+    "description": "200 TC cotton, 1 pillow cover, neutral color."
+   },
+   {
+    "name": "LED Reading Lamp",
+    "category": "Lighting",
+    "price": 1600,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Adjustable arm, cool daylight LED, USB charging port."
+   }
+  ]
+ },
+ {
+  "id": "rs3",
+  "slug": "classic-royal-bedroom",
+  "name": "Classic Royal Bedroom Set",
+  "roomType": "bedroom",
+  "roomTypeLabel": "Bedroom",
+  "style": "classic",
+  "styleLabel": "Classic",
+  "priceTier": "luxury",
+  "image": "/room-sets/bedroom-classic.png",
+  "description": "A regal bedroom with a carved wooden bed, rich traditional fabrics, antique lamps, and ornate decor. Designed for heritage hotels and luxury homes.",
+  "designerNote": "This set draws from India’s rich heritage of craftsmanship. The carved bed is the centerpiece, complemented by brass-accented lamps and rich fabric tones. Ideal for heritage properties, palace hotels, and luxury villas seeking an authentic royal aesthetic.",
+  "suitableFor": [
+   "hotel",
+   "resort",
+   "heritage property"
+  ],
+  "roomSize": "200-300 sq ft",
+  "items": [
+   {
+    "name": "Carved Royal Wooden Bed (King)",
+    "category": "Furniture",
+    "price": 48000,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Hand-carved sheesham wood, traditional motifs, premium finish."
+   },
+   {
+    "name": "Luxury Spring Mattress (King)",
+    "category": "Bedding",
+    "price": 22000,
+    "qty": 1,
+    "role": "Comfort",
+    "description": "Pocketed spring, pillow-top, premium quilted cover."
+   },
+   {
+    "name": "Antique Brass Bedside Lamps (Pair)",
+    "category": "Lighting",
+    "price": 4800,
+    "qty": 2,
+    "role": "Ambient",
+    "description": "Antique brass finish, fabric shade, warm LED."
+   },
+   {
+    "name": "Traditional Area Rug (8x5 ft)",
+    "category": "Decor",
+    "price": 8500,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Persian-style pattern, hand-tufted, stain-resistant."
+   },
+   {
+    "name": "Oil-Style Wall Painting (Large)",
+    "category": "Decor",
+    "price": 7500,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "Canvas print, ornate gold frame, traditional scene."
+   },
+   {
+    "name": "Silk Bedsheet Set (King, Premium)",
+    "category": "Bedding",
+    "price": 6800,
+    "qty": 2,
+    "role": "Essential",
+    "description": "Silk blend, 4 pillow covers, embroidered borders."
+   },
+   {
+    "name": "Heavy Velvet Curtains (Pair, 8ft)",
+    "category": "Decor",
+    "price": 7200,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Velvet, thermal insulated, lined, royal tones."
+   },
+   {
+    "name": "Decorative Throw Cushions (Set of 4)",
+    "category": "Decor",
+    "price": 3200,
+    "qty": 1,
+    "role": "Accent",
+    "description": "Embroidered, silk-blend covers, mixed sizes."
+   }
+  ]
+ },
+ {
+  "id": "rs4",
+  "slug": "modern-modular-kitchen",
+  "name": "Modern Modular Kitchen Set",
+  "roomType": "kitchen",
+  "roomTypeLabel": "Kitchen",
+  "style": "modern",
+  "styleLabel": "Modern",
+  "priceTier": "premium",
+  "image": "/room-sets/kitchen-modern.png",
+  "description": "A complete modular kitchen with granite countertop, stainless steel cookware set, chimney, cabinet organizers, and all essentials visible in the image.",
+  "designerNote": "This modular kitchen package is engineered for efficiency. The granite countertop is heat and scratch resistant, the chimney handles heavy Indian cooking, and the cabinet organizers maximize storage. Ideal for residential kitchens and small cafe kitchens.",
+  "suitableFor": [
+   "home",
+   "cafe",
+   "small restaurant"
+  ],
+  "roomSize": "60-100 sq ft",
+  "items": [
+   {
+    "name": "Granite Countertop Slab (Premium, per sqft)",
+    "category": "Building",
+    "price": 2600,
+    "qty": 20,
+    "role": "Statement piece",
+    "description": "Polished black galaxy, 18mm, premium grade."
+   },
+   {
+    "name": "Kitchen Chimney (Wall-Mount, 90cm)",
+    "category": "Appliance",
+    "price": 14500,
+    "qty": 1,
+    "role": "Functional",
+    "description": "1200 m³/hr suction, auto-clean, baffle filter."
+   },
+   {
+    "name": "Stainless Steel Cookware Set (7 pc)",
+    "category": "Kitchenware",
+    "price": 2900,
+    "qty": 2,
+    "role": "Essential",
+    "description": "SS304 food-grade, glass lids, encapsulated base."
+   },
+   {
+    "name": "Cabinet Organizer Set (Pull-out)",
+    "category": "Hardware",
+    "price": 8500,
+    "qty": 1,
+    "role": "Functional",
+    "description": "3 pull-out baskets, bottle rack, corner carousel."
+   },
+   {
+    "name": "Modular Cabinet Set (L-Shape)",
+    "category": "Furniture",
+    "price": 28000,
+    "qty": 1,
+    "role": "Statement piece",
+    "description": "MDF cabinets, soft-close hinges, acrylic finish."
+   },
+   {
+    "name": "LED Under-Cabinet Lights (Strip, 3m)",
+    "category": "Lighting",
+    "price": 3800,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Warm white, self-adhesive, motion sensor optional."
+   },
+   {
+    "name": "Kitchen Tile Set (Wall, per box)",
+    "category": "Building",
+    "price": 1800,
+    "qty": 8,
+    "role": "Accent",
+    "description": "Ceramic, glossy, easy-clean, 1x1 ft per tile."
+   },
+   {
+    "name": "Stainless Steel Utensil Rack",
+    "category": "Kitchenware",
+    "price": 1600,
+    "qty": 1,
+    "role": "Functional",
+    "description": "Wall-mounted, rust-proof, 6 hooks."
+   }
+  ]
+ },
+ {
+  "id": "rs5",
+  "slug": "commercial-restaurant-kitchen",
+  "name": "वाणिज्यिक रेस्टोरेंट किचन सेट",
+  "roomType": "kitchen",
+  "roomTypeLabel": "किचन",
+  "style": "commercial",
+  "styleLabel": "वाणिज्यिक",
+  "priceTier": "luxury",
+  "image": "/room-sets/kitchen-commercial.png",
+  "description": "स्टील काउंटर, वाणिज्यिक खाना पकाने के बर्तन, शेल्विंग, एक्सहास्ट हुड, और पेशेवर ग्रेड का उपकरण वाला एक पूर्ण वाणिज्यिक किचन फिटआउट। तैयार है खाना पकाने के लिए।",
+  "designerNote": "यह रेस्टोरेंट, क्लाउड किचन और कैंटीन के लिए डिज़ाइन किया गया एक टर्नकी वाणिज्यिक किचन पैकेज है। SS304 काउंटर और शेल्विंग FSSAI मानकों को पूरा करते हैं, एक्सहास्ट हुड भारी खाना पकाने के बोझ को संभालता है, और लेआउट किचन कार्ट्राइंगल को अनुकूलित करता है। अपने दैनिक कवर काउंट के आधार पर मात्राओं को स्केल करें।",
+  "suitableFor": [
+   "restaurant",
+   "cloud kitchen",
+   "canteen"
+  ],
+  "roomSize": "150-300 वर्ग फीट",
+  "items": [
+   {
+    "name": "स्टेनलेस स्टील प्रिप काउंटर (8ft)",
+    "category": "किचनवेयर",
+    "price": 18000,
+    "qty": 2,
+    "role": "स्टेटमेंट पीस",
+    "description": "SS304, 18-गेज, अंडरशेल्फ, फूड-ग्रेड।"
+   },
+   {
+    "name": "वाणिज्यिक एक्सहास्ट हुड (6ft)",
+    "category": "एप्लायंस",
+    "price": 28000,
+    "qty": 1,
+    "role": "फंक्शनल",
+    "description": "SS बॉडी, हेवी-ड्यूटी ब्लोअर, बैफल फिल्टर।"
+   },
+   {
+    "name": "वाणिज्यिक खाना पकाने के बर्तन सेट (बल्क)",
+    "category": "किचनवेयर",
+    "price": 15500,
+    "qty": 1,
+    "role": "एसेंशियल",
+    "description": "बड़ा कढ़ाई, स्टॉक पॉट्स, फ्राइंग पैन, SS304।"
+   },
+   {
+    "name": "वॉल शेल्विंग यूनिट (SS, 6ft)",
+    "category": "हार्डवेयर",
+    "price": 8200,
+    "qty": 2,
+    "role": "फंक्शनल",
+    "description": "SS304, 4 टियर्स, प्रति शेल्फ 200kg लोड।"
+   },
+   {
+    "name": "स्टेनलेस स्टील उपकरण (बल्क, 100pc)",
+    "category": "किचनवेयर",
+    "price": 12000,
+    "qty": 1,
+    "role": "एसेंशियल",
+    "description": "प्लेट, बाउल्स, ग्लासेस, स्पून, SS304 फूड-ग्रेड।"
+   },
+   {
+    "name": "एंटी-फैटिग किचन मैट (प्रति sqm)",
+    "category": "हार्डवेयर",
+    "price": 1400,
+    "qty": 6,
+    "role": "फंक्शनल",
+    "description": "रबर, ग्रीस-रेजिस्टेंट, स्लिप-प्रूफ।"
+   },
+   {
+    "name": "वाणिज्यिक LED पैनल (40W, प्रति यूनिट)",
+    "category": "लाइटिंग",
+    "price": 1800,
+    "qty": 6,
+    "role": "फंक्शनल",
+    "description": "कूल डेलाइट, 6500K, किचन के लिए IP44 रेटेड।"
+   },
+   {
+    "name": "किचन ट्रॉली (SS, 3-टियर)",
+    "category": "किचनवेयर",
+    "price": 6500,
+    "qty": 2,
+    "role": "फंक्शनल",
+    "description": "SS304, स्विवेल कैस्टर्स, 100kg लोड।"
+   }
+  ]
+ },
+ {
+  "id": "rs6",
+  "slug": "elegant-guest-bathroom",
+  "name": "शानदार मेहमान बाथरूम सेट",
+  "roomType": "bathroom",
+  "roomTypeLabel": "बाथरूम",
+  "style": "modern",
+  "styleLabel": "आधुनिक",
+  "priceTier": "budget",
+  "image": "/room-sets/bathroom-elegant.png",
+  "description": "पूर्ण बाथरूम सेट में मार्बल वैनिटी, गोल दर्पण, पीतल की फिक्सचर्स, तौलिया रैक, और पौधे शामिल हैं। छवि में दिखाए गए प्रत्येक आइटम शामिल हैं।",
+  "designerNote": "यह बाथरूम पैकेस्टेस्टेटिक्स और व्यावहारिकता के बीच संतुलन बनाता है। मार्बल-जैसा वैनिटी एक स्टेटमेंट पीस है, पीतल की फिक्सचर्स गर्मी जोड़ती हैं, और पौधे स्पेस में जीवन लाते हैं। होटल मेहमान बाथरूम और आधुनिक आवासीय बाथरूम के लिए आदर्श।",
+  "suitableFor": [
+   "hotel",
+   "home",
+   "guesthouse"
+  ],
+  "roomSize": "35-60 वर्ग फुट",
+  "items": [
+   {
+    "name": "मार्बल-वैनिटी काउंटर सिंक के साथ",
+    "category": "बाथरूम",
+    "price": 12500,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "मार्बल-जैसा टॉप, सिरैमिक बेसिन, एसएस ब्रैकेट्स।"
+   },
+   {
+    "name": "डेकोरेटिव गोल वॉल मिरर (60cm)",
+    "category": "डेकोर",
+    "price": 2400,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "मेटल फ्रेम, पुराने पीतल का फिनिश, 5mm फ्लोट ग्लास।"
+   },
+   {
+    "name": "पीतल फॉसेट सेट (मिक्सर + सिंक)",
+    "category": "बाथरूम",
+    "price": 4800,
+    "qty": 1,
+    "role": "फंक्शनल",
+    "description": "पुराना पीतल, वॉल-माउंटेड, 5-साल की वारंटी।"
+   },
+   {
+    "name": "तौलिया रैक सेट (पीतल, 4-पीस)",
+    "category": "बाथरूम",
+    "price": 2200,
+    "qty": 1,
+    "role": "फंक्शनल",
+    "description": "तौलिया बार, रिंग्स, रोब हुक, पुराना फिनिश।"
+   },
+   {
+    "name": "बाथ तौलिया सेट (प्रीमियम, 6 पीस)",
+    "category": "बाथ",
+    "price": 2800,
+    "qty": 2,
+    "role": "एसेंशियल",
+    "description": "400 GSM कॉटन, 2 बाथ + 2 हैंड + 2 फेस तौलिया।"
+   },
+   {
+    "name": "बाथरूम टाइल सेट (फ्लोर + वॉल, प्रति बॉक्स)",
+    "category": "बिल्डिंग",
+    "price": 2600,
+    "qty": 6,
+    "role": "एक्सेंट",
+    "description": "एंटी-स्किड फ्लोर, ग्लॉसी वॉल, सिरैमिक।"
+   },
+   {
+    "name": "इनडोर प्लांट्स (सेट ऑफ 2, पॉटेड)",
+    "category": "डेकोर",
+    "price": 1600,
+    "qty": 1,
+    "role": "एक्सेंट",
+    "description": "लो-लाइट वेराइटीज, सिरैमिक पॉट्स शामिल।"
+   },
+   {
+    "name": "एलईडी वैनिटी लाइट (मिरर ऊपर)",
+    "category": "लाइटिंग",
+    "price": 1900,
+    "qty": 1,
+    "role": "एम्बिएंट",
+    "description": "वार्म व्हाइट, IP44, ब्रश्ड स्टील फिनिश।"
+   }
+  ]
+ },
+ {
+  "id": "rs7",
+  "slug": "luxury-master-bathroom",
+  "name": "लक्ज़री मास्टर बाथरूम सेट",
+  "roomType": "bathroom",
+  "roomTypeLabel": "बाथरूम",
+  "style": "luxury",
+  "styleLabel": "लक्ज़री",
+  "priceTier": "luxury",
+  "image": "/room-sets/bathroom-luxury.png",
+  "description": "एक स्पा-जैसा मास्टर बाथरूम जिसमें स्टैंडिंग बाथटब, डबल वैनिटी, संगमरमर की टाइलें, ब्रास फिक्सचर और मूड लाइटिंग है। अंतिम लक्ज़री पैकेज।",
+  "designerNote": "यह एक स्पा-ग्रेड बाथरूम पैकेज है जो लक्ज़री होटल सूट्स और प्रीमियम आवासीय मास्टर बाथरूम के लिए डिज़ाइन किया गया है। स्टैंडिंग बाथटब फोकल पॉइंट है, डबल वैनिटी सुविधा जोड़ती है, और संगमरमर की टाइलें एक निरंतर प्रीमियम सतह बनाती हैं। मूड लाइटिंग शांति का अनुभव पूरा करती है।",
+  "suitableFor": [
+   "hotel",
+   "luxury home",
+   "resort"
+  ],
+  "roomSize": "80-120 वर्ग फुट",
+  "items": [
+   {
+    "name": "स्टैंडिंग एक्रिलिक बाथटब",
+    "category": "बाथरूम",
+    "price": 32000,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "एक्रिलिक, 170cm, प्रीमियम ग्लॉस फिनिश, वेस्ट इनक्लूडेड।"
+   },
+   {
+    "name": "संगमरमर टॉप के साथ डबल वैनिटी",
+    "category": "बाथरूम",
+    "price": 28000,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "2 सिंक, संगमरमर टॉप, सॉफ्ट-क्लोज ड्रॉयर, SS हार्डवेयर।"
+   },
+   {
+    "name": "राउंड डिज़ाइनर मिरर (80cm, जोड़ी)",
+    "category": "डेकोर",
+    "price": 3600,
+    "qty": 2,
+    "role": "एक्सेंट",
+    "description": "LED-बैकलिट, एंटी-फॉग, टच डिमर।"
+   },
+   {
+    "name": "प्रीमियम ब्रास फॉसेट सेट (पूरा)",
+    "category": "बाथरूम",
+    "price": 12000,
+    "qty": 1,
+    "role": "फंक्शनल",
+    "description": "मिक्सर, डाइवर्टर, हैंड शॉवर, एंटीक ब्रास।"
+   },
+   {
+    "name": "संगमरमर फर्श + दीवार की टाइलें (प्रति बॉक्स)",
+    "category": "बिल्डिंग",
+    "price": 3200,
+    "qty": 20,
+    "role": "स्टेटमेंट पीस",
+    "description": "इटालियन संगमरमर-लुक, बड़ा फॉर्मेट, प्रीमियम पोलिश।"
+   },
+   {
+    "name": "लक्ज़री तौलिया सेट (700 GSM, 8 टुकड़े)",
+    "category": "बाथ",
+    "price": 5500,
+    "qty": 2,
+    "role": "एसेंशियल",
+    "description": "मिस्री कपास, 4 बाथ + 2 हैंड + 2 फेस।"
+   },
+   {
+    "name": "रेन शॉवर हेड + हैंड शॉवर",
+    "category": "बाथरूम",
+    "price": 6500,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "300mm रेन शॉवर, ब्रास बॉडी, थर्मोस्टैटिक मिक्सर।"
+   },
+   {
+    "name": "मूड LED स्ट्रिप्स (वाटरप्रूफ, 10m)",
+    "category": "लाइटिंग",
+    "price": 4200,
+    "qty": 1,
+    "role": "एम्बिएंट",
+    "description": "IP68, RGB + वॉर्म व्हाइट, रिमोट कंट्रोल।"
+   },
+   {
+    "name": "प्रीमियम बाथमैट + एक्सेसरीज सेट",
+    "category": "बाथ",
+    "price": 3200,
+    "qty": 1,
+    "role": "एक्सेंट",
+    "description": "कॉटन बाथमैट, साबन डिस्पेंसर, होल्डर, ट्रे।"
+   }
+  ]
+ },
+ {
+  "id": "rs8",
+  "slug": "restaurant-dining-area",
+  "name": "रेस्टोरेंट डाइनिंग एरिया सेट (10 कवर)",
+  "roomType": "restaurant",
+  "roomTypeLabel": "रेस्टोरेंट",
+  "style": "modern",
+  "styleLabel": "आधुनिक",
+  "priceTier": "premium",
+  "image": "/room-sets/restaurant-dining.png",
+  "description": "10 सीटर सेटअप के साथ पूर्ण रेस्टोरेंट डाइनिंग एरिया: लकड़ी के टेबल, अपहोल्स्टर्ड कुर्सियां, चैंडेलियर, दीवार सजावट, पौधे और एम्बिएंट लाइटिंग। खोलने के लिए तैयार।",
+  "designerNote": "यह डाइनिंग एरिया पैकेज एक 20-कवर रेस्टोरेंट (10 के 2 टेबल क्लस्टर) के लिए डिज़ाइन किया गया है। लकड़ी के टेबल टिकाऊ और साफ करने में आसान हैं, अपहोल्स्टर्ड कुर्सियां लंबे बैठने के लिए आराम प्रदान करती हैं, और चैंडेलियर एक फोकल पॉइंट बनाता है। बड़े रेस्टोरेंट के लिए स्केल अप करें।",
+  "suitableFor": [
+   "restaurant",
+   "cafe",
+   "banquet"
+  ],
+  "roomSize": "200-300 वर्ग फुट",
+  "items": [
+   {
+    "name": "लकड़ी का डाइनिंग टेबल (6 सीटर, शीशम)",
+    "category": "फर्नीचर",
+    "price": 18500,
+    "qty": 2,
+    "role": "स्टेटमेंट पीस",
+    "description": "शीशम लकड़ी, प्राकृतिक फिनिश, 6 लोग बैठ सकते हैं, मजबूत बिल्ड।"
+   },
+   {
+    "name": "अपहोल्स्टर्ड डाइनिंग कुर्सी (जोड़ी)",
+    "category": "फर्नीचर",
+    "price": 4200,
+    "qty": 10,
+    "role": "फंक्शनल",
+    "description": "पैडेड सीट, लकड़ी का फ्रेम, स्टेन-रेसिस्टेंट कपड़ा।"
+   },
+   {
+    "name": "क्रिस्टल चैंडेलियर (8-लाइट)",
+    "category": "लाइटिंग",
+    "price": 18500,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "K9 क्रिस्टल, क्रोम फ्रेम, वार्म LED, 60cm व्यास।"
+   },
+   {
+    "name": "दीवार सजावट सेट (फ्रेम्ड, 3 टुकड़े)",
+    "category": "डेकोर",
+    "price": 4500,
+    "qty": 2,
+    "role": "एक्सेंट",
+    "description": "कैनवास प्रिंट्स, लकड़ी के फ्रेम, खाना/कला थीम।"
+   },
+   {
+    "name": "इनडोर प्लांट्स (बड़े, पॉटेड, जोड़ी)",
+    "category": "डेकोर",
+    "price": 3800,
+    "qty": 2,
+    "role": "एक्सेंट",
+    "description": "5ft ऊंचाई, सिरेमिक पॉट्स, कम-मेनटेनेंस वेराइटी।"
+   },
+   {
+    "name": "टेबल लिनेन सेट (प्रति टेबल)",
+    "category": "किचनवेयर",
+    "price": 1800,
+    "qty": 2,
+    "role": "एसेंशियल",
+    "description": "टेबलक्लॉथ + 6 नेपकिन्स, स्टेन-रेसिस्टेंट, मशीन वॉश।"
+   },
+   {
+    "name": "क्रॉकरी + कटलरी सेट (20 कवर)",
+    "category": "किचनवेयर",
+    "price": 9500,
+    "qty": 1,
+    "role": "एसेंशियल",
+    "description": "प्लेट, बाउल, ग्लास, कटलरी, SS304 + बोन चाइना।"
+   },
+   {
+    "name": "एम्बिएंट वॉल स्कॉन्सेस (जोड़ी)",
+    "category": "लाइटिंग",
+    "price": 3200,
+    "qty": 4,
+    "role": "एम्बिएंट",
+    "description": "वार्म LED, ब्रश्ड स्टील, डिमेबल।"
+   }
+  ]
+ },
+ {
+  "id": "rs9",
+  "slug": "hotel-lobby-lounge",
+  "name": "होटल लॉबी लाउंज सेट",
+  "roomType": "hotel-lobby",
+  "roomTypeLabel": "होटल लॉबी",
+  "style": "luxury",
+  "styleLabel": "लक्जरी",
+  "priceTier": "luxury",
+  "image": "/room-sets/hotel-lobby.png",
+  "description": "एक पूर्ण होटल लॉबी जिसमें सोफा सेट, कॉफी टेबल, चैंडेलियर, पौधे, दीवार का दर्पण, और रिसेप्शन डेस्क शामिल है। आप जो देखते हैं वह सब शामिल है।",
+  "designerNote": "होटल लॉबी पहला प्रभाव है — यह पैकेज एक एकीकृत लक्जरी अनुभव प्रदान करता है। सोफा सेट उच्च ट्रैफिक के लिए कॉमर्शियल-ग्रेड है, चैंडेलियर मूड सेट करता है, और दीवार का दर्पण गहराई और रोशनी जोड़ता है। रिसेप्शन डेस्क कार्यात्मक है बिना स्पेस को डोमिनेट किए।",
+  "suitableFor": [
+   "hotel",
+   "resort",
+   "corporate office"
+  ],
+  "roomSize": "300-500 वर्ग फुट",
+  "items": [
+   {
+    "name": "कॉमर्शियल सोफा सेट (3+1+1)",
+    "category": "फर्नीचर",
+    "price": 68000,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "हाई-डेंसिटी फोम, स्टेन-रेसिस्टेंट फैब्रिक, कॉमर्शियल ग्रेड।"
+   },
+   {
+    "name": "डिज़ाइनर कॉफी टेबल (ग्लास टॉप)",
+    "category": "फर्नीचर",
+    "price": 12500,
+    "qty": 2,
+    "role": "कार्यात्मक",
+    "description": "8mm टेम्पर्ड ग्लास, SS फ्रेम, 110x60cm।"
+   },
+   {
+    "name": "ग्रैंड क्रिस्टल चैंडेलियर (12-लाइट)",
+    "category": "लाइटिंग",
+    "price": 38000,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "K9 क्रिस्टल, क्रोम फ्रेम, डिमेबल LED, 80cm।"
+   },
+   {
+    "name": "बड़ा दीवार का दर्पण (ऑर्नेट, 90cm)",
+    "category": "डिकॉर",
+    "price": 6800,
+    "qty": 2,
+    "role": "एक्सेंट",
+    "description": "ऑर्नेट फ्रेम, एंटीक फिनिश, 5mm फ्लोट ग्लास।"
+   },
+   {
+    "name": "रिसेप्शन डेस्क (कर्व्ड, मॉड्यूलर)",
+    "category": "फर्नीचर",
+    "price": 32000,
+    "qty": 1,
+    "role": "कार्यात्मक",
+    "description": "MDF + वेनियर, LED एक्सेंट, केबल मैनेजमेंट।"
+   },
+   {
+    "name": "बड़े इनडोर पौधे (6ft, जोड़ी)",
+    "category": "डिकॉर",
+    "price": 5500,
+    "qty": 2,
+    "role": "एक्सेंट",
+    "description": "फॉक्स या लाइव ऑप्शन, प्रीमियम सिरेमिक पॉट्स।"
+   },
+   {
+    "name": "लॉबी एरिया रग (12x8 ft)",
+    "category": "डिकॉर",
+    "price": 18000,
+    "qty": 1,
+    "role": "स्टेटमेंट पीस",
+    "description": "हैंड-टैफ्टेड, कॉमर्शियल ग्रेड, स्टेन-रेसिस्टेंट।"
+   },
+   {
+    "name": "डिकोरेटिव वॉल स्कॉन्सेस (जोड़ी)",
+    "category": "लाइटिंग",
+    "price": 4200,
+    "qty": 4,
+    "role": "एम्बिएंट",
+    "description": "क्रिस्टल एक्सेंट, वार्म LED, डिमेबल।"
+   }
+  ]
+ },
+ {
+  "id": "rs10",
+  "slug": "cafe-seating-area",
+  "name": "कैफे बैठने का क्षेत्र सेट (12 कवर)",
+  "roomType": "cafe",
+  "roomTypeLabel": "कैफे",
+  "style": "minimal",
+  "styleLabel": "न्यूनतम",
+  "priceTier": "budget",
+  "image": "/room-sets/cafe-seating.png",
+  "description": "एक सुखद कैफे बैठने का क्षेत्र जिसमें लकड़ी की कुर्सियां, मेज़, पेंडेंट लाइट्स, पौधे और एक बुकशेल्फ़ है। एक पूरे कैफे कोने के लिए छवि में मौजूद सब कुछ।",
+  "designerNote": "यह कैफे पैकेज स्टार्टअप्स और छोटे व्यवसायों के लिए डिज़ाइन किया गया है। लकड़ी की कुर्सियां और मेज़ टिकाऊ हैं लेकिन स्टाइलिश, पेंडेंट लाइट्स गोपनीयता बनाती हैं, और बुकशेल्फ़ एक सुखद, रहने वाले जैसा अहसास देता है। पौधे के एक्सेंट्स रखरखाव के ओवरहेड के बिना गर्माहट लाते हैं।",
+  "suitableFor": [
+   "cafe",
+   "bakery",
+   "co-working"
+  ],
+  "roomSize": "150-250 वर्ग फुट",
+  "items": [
+   {
+    "name": "लकड़ी का कैफे मेज़ (4 सीटर)",
+    "category": "फर्नीचर",
+    "price": 8200,
+    "qty": 3,
+    "role": "बयानी टुकड़ा",
+    "description": "आम की लकड़ी का टॉप, मेटल के पैर, 4 लोगों के लिए, 120x60cm।"
+   },
+   {
+    "name": "लकड़ी का कैफे कुर्सी",
+    "category": "फर्नीचर",
+    "price": 1800,
+    "qty": 12,
+    "role": "कार्यात्मक",
+    "description": "शीशम की लकड़ी, प्राकृतिक फिनिश, स्टैकेबल, टिकाऊ।"
+   },
+   {
+    "name": "पेंडेंट लाइट सेट (इंडस्ट्रियल, 3pc)",
+    "category": "लाइटिंग",
+    "price": 4500,
+    "qty": 1,
+    "role": "एम्बिएंट",
+    "description": "मेटल का शेड, वार्म LED, एडजस्टेबल कॉर्ड, 3 लाइट्स।"
+   },
+   {
+    "name": "दीवार बुकशेल्फ़ (6ft, फ्लोटिंग)",
+    "category": "फर्नीचर",
+    "price": 6800,
+    "qty": 1,
+    "role": "कार्यात्मक",
+    "description": "लकड़ी + मेटल, 5 टियर्स, दीवार-माउंटेड।"
+   },
+   {
+    "name": "इंडोर प्लांट्स (स्मॉल, सेट ऑफ 4)",
+    "category": "डेकोर",
+    "price": 2800,
+    "qty": 1,
+    "role": "एक्सेंट",
+    "description": "लो-लाइट, सिरेमिक पॉट्स, विभिन्न आकार।"
+   },
+   {
+    "name": "कैफे क्रॉकरी सेट (12 कवर)",
+    "category": "किचनवेयर",
+    "price": 6500,
+    "qty": 1,
+    "role": "आवश्यक",
+    "description": "कप, प्लेट, सॉसर, SS कटलरी, सिरेमिक।"
+   },
+   {
+    "name": "मेन्यू बोर्ड (चॉकबोर्ड स्टाइल)",
+    "category": "डेकोर",
+    "price": 2200,
+    "qty": 1,
+    "role": "कार्यात्मक",
+    "description": "लकड़ी का फ्रेम, मैग्नेटिक सर्फेस, दीवार-माउंटेड।"
+   },
+   {
+    "name": "कैफे क्षेत्र रग (8x5 ft)",
+    "category": "डेकोर",
+    "price": 3800,
+    "qty": 1,
+    "role": "एक्सेंट",
+    "description": "कॉटन, वॉशेबल, न्यूट्रल पैटर्न, नॉन-स्लिप।"
+   }
+  ]
+ }
+]
